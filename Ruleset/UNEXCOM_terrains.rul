@@ -701,40 +701,43 @@ terrains:
       - STR_SOVIET_SUPPORT
       - STR_SOVIET_ELITE
 #END OUTPOST UBASE
+# Kiro have managed to upgrade those Alien Pyramids into his new design to surpass the old one.
     mapBlocks:
-      - name: UBASE_OUTPOST_00 #01 #Command Center W; Kiro turns this into radar center
+      - name: UBASE_OUTPOST_00 #01 #Communication Center
         width: 20
         length: 20
         groups: 3
         items:
           SPTURRET_SPAWNER:
-            - [ 9, 15, 0]
-            - [ 9, 3, 0]
-            - [ 14, 16, 1]
-            - [ 16, 14, 1]
-            - [ 4, 16, 1]
-            - [ 2, 14, 1]
-            - [ 2, 4, 1]
-            - [ 4, 2, 1]
-            - [ 14, 2, 1]
-            - [ 16, 4, 1]
+            - [ 1, 1, 0]
+            - [ 18, 1, 0]
+            - [ 1, 18, 0]
+            - [ 18, 18, 0]
         fuseTimers:
           SPTURRET_SPAWNER: [0, 0]
-      - name: UBASE_OUTPOST_01
-        width: 20
-        length: 20
-      - name: UBASE_OUTPOST_02
+      - name: UBASE_OUTPOST_01 #02 Barracks
         width: 20
         length: 20
         items:
           SPTURRET_SPAWNER:
-            - [ 2, 7, 1]
-            - [ 2, 2, 1]
-            - [ 17, 2, 1]
-            - [ 17, 17, 1]
+            - [ 1, 1, 0]
+            - [ 18, 1, 0]
+            - [ 1, 18, 0]
+            - [ 18, 18, 0]
         fuseTimers:
           SPTURRET_SPAWNER: [0, 0]
-      - name: UBASE_OUTPOST_03
+      - name: UBASE_OUTPOST_02 #03 Weapons Factory
+        width: 20
+        length: 20
+        items:
+          SPTURRET_SPAWNER:
+            - [ 1, 1, 0]
+            - [ 18, 1, 0]
+            - [ 1, 18, 0]
+            - [ 18, 18, 0]
+        fuseTimers:
+          SPTURRET_SPAWNER: [0, 0]
+      - name: UBASE_OUTPOST_03 #04 Construction Yard
         width: 20
         length: 20
         items:
@@ -752,7 +755,7 @@ terrains:
         width: 10
         length: 10
         groups: 1
-      - name: UBASE_OUTPOST_07 ## Kiro changes this into a power generators.
+      - name: UBASE_OUTPOST_07 # Plasma Artillery Site
         width: 10
         length: 10
         groups: 5
@@ -774,14 +777,14 @@ terrains:
         width: 10
         length: 10
         groups: 1
-      - name: UBASE_OUTPOST_12
+      - name: UBASE_OUTPOST_12 # Power Generator
         width: 10
         length: 10
         groups: 5
         items:
           STR_ELERIUM_115:
             - [4, 4, 0]
-      - name: UBASE_OUTPOST_13
+      - name: UBASE_OUTPOST_13 # Plasma Gatling Turret
         width: 10
         length: 10
         items:
@@ -789,19 +792,13 @@ terrains:
             - [ 4, 4, 0]
         fuseTimers:
           SPTURRET_SPAWNER: [0, 0]
-      - name: UBASE_OUTPOST_14
+      - name: UBASE_OUTPOST_14 # Missile Tower
         width: 10
         length: 10
         items:
           SPTURRET_SPAWNER:
-            - [ 4, 2, 4]
-            - [ 2, 4, 4]
-            - [ 4, 6, 4]
-            - [ 6, 4, 4]
-            - [ 4, 3, 6]
-            - [ 3, 4, 6]
-            - [ 5, 4, 6]
-            - [ 4, 5, 6]
+            - [ 4, 9, 1]
+            - [ 9, 4, 1]
         fuseTimers:
           SPTURRET_SPAWNER: [0, 0]
   - name: UBASE_BASE_SURFACE
@@ -837,18 +834,34 @@ terrains:
         width: 20
         length: 20
         groups: 3
+        items:
+          SPTURRET_SPAWNER:
+            - [ 1, 1, 0]
+            - [ 18, 1, 0]
+            - [ 1, 18, 0]
+            - [ 18, 18, 0]
+        fuseTimers:
+          SPTURRET_SPAWNER: [0, 0]
       - name: UBASE_OUTPOST_01
         width: 20
         length: 20
+        items:
+          SPTURRET_SPAWNER:
+            - [ 1, 1, 0]
+            - [ 18, 1, 0]
+            - [ 1, 18, 0]
+            - [ 18, 18, 0]
+        fuseTimers:
+          SPTURRET_SPAWNER: [0, 0]
       - name: UBASE_OUTPOST_02
         width: 20
         length: 20
         items:
           SPTURRET_SPAWNER:
-            - [ 2, 7, 1]
-            - [ 2, 2, 1]
-            - [ 17, 2, 1]
-            - [ 17, 17, 1]
+            - [ 1, 1, 0]
+            - [ 18, 1, 0]
+            - [ 1, 18, 0]
+            - [ 18, 18, 0]
         fuseTimers:
           SPTURRET_SPAWNER: [0, 0]
       - name: UBASE_OUTPOST_03
@@ -874,8 +887,10 @@ terrains:
         length: 10
         groups: 5
         items:
-          STR_ELERIUM_115:
-            - [4, 4, 0]
+          SPTURRET_SPAWNER:
+            - [ 4, 7, 0]
+        fuseTimers:
+          SPTURRET_SPAWNER: [0, 0]
       - name: UBASE_OUTPOST_08
         width: 10
         length: 10
@@ -898,7 +913,7 @@ terrains:
         items:
           STR_ELERIUM_115:
             - [4, 4, 0]
-      - name: UBASE_OUTPOST_13
+      - name: UBASE_OUTPOST_13 #Plasma Turret
         width: 10
         length: 10
         items:
@@ -906,19 +921,13 @@ terrains:
             - [ 4, 4, 0]
         fuseTimers:
           SPTURRET_SPAWNER: [0, 0]
-      - name: UBASE_OUTPOST_14
+      - name: UBASE_OUTPOST_14 #Missile Tower
         width: 10
         length: 10
         items:
           SPTURRET_SPAWNER:
-            - [ 4, 2, 4]
-            - [ 2, 4, 4]
-            - [ 4, 6, 4]
-            - [ 6, 4, 4]
-            - [ 4, 3, 6]
-            - [ 3, 4, 6]
-            - [ 5, 4, 6]
-            - [ 4, 5, 6]
+            - [ 4, 9, 1]
+            - [ 9, 4, 1]
         fuseTimers:
           SPTURRET_SPAWNER: [0, 0]
       - name: UBASE_SURFACE00
@@ -1037,14 +1046,8 @@ terrains:
         length: 10
         items:
           SPTURRET_SPAWNER:
-            - [ 4, 2, 4]
-            - [ 2, 4, 4]
-            - [ 4, 6, 4]
-            - [ 6, 4, 4]
-            - [ 4, 3, 6]
-            - [ 3, 4, 6]
-            - [ 5, 4, 6]
-            - [ 4, 5, 6]
+            - [ 4, 9, 1]
+            - [ 9, 4, 1]
         fuseTimers:
           SPTURRET_SPAWNER: [0, 0]
       - name: UBASE_SURFACE00
