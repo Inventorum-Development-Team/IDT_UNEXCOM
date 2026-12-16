@@ -3647,6 +3647,7 @@ items:
     tuUse: 10
     flatRate: true
     medikitActionName: STR_ACTIVATE_MEDIKIT
+    medikitTargetSelf: true
     listOrder: 2137
   - type: STR_MEDICAL_BAG
     medikitBackground: MEDIKIT_BACKGROUND
@@ -3676,6 +3677,7 @@ items:
     attraction: 5
     experienceTrainingMode: 19
     medikitActionName: STR_DEPLOY_MEDICAL_BAG
+    medikitTargetSelf: true
     listOrder: 2138
   - type: STR_FIELD_DRESSING
     categories: [ STR_MEDICAL, STR_LIGHT_EQUIPMENT ]
