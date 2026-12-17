@@ -2055,7 +2055,7 @@ ufos:
           length: 20
           height: 2
 ##### Terrorist UFO Ends
-##### NPC Space Shuttles
+##### NPC Space Shuttles + Kiro added this to stop this errors
   - type: STR_SPACE_SHUTTLE_NPC
     size: STR_VERY_SMALL
     damageMax: 1
@@ -2086,18 +2086,22 @@ ufos:
     battlescapeTerrainData:
       name: UFO_120
       mapDataSets:
-        - BLANKS
-        - U_EXT01
-        - U_WALL01
-        - U_DISEC1
-        - U_OPER1
-        - PUFOL83
-        - PUFOL83-B
-        - U_PODS
+      - BLANKS
+      - IDT_A1UFO_FLOOR3
+      - IDT_A1UFO_WALLS3
+      - IDT_A1UFO_CLIMB1
+      - IDT_A1UFO_RAMPS1
+      - IDT_A1UFO_EXTWEAPONS1
+      - IDT_A1UFO_DOORS1
+      - IDT_A1UFO_TECHTIER1
+      - IDT_A1UFO_TECHTIER2
+      - IDT_A1UFO_TECHTIER3
+      - IDT_A1UFO_TECHTIER4
+      - IDT_A1UFO_TECHTIER5
       mapBlocks:
         - name: P4_A
-          width: 20
-          length: 20
+          width: 30
+          length: 30
 #
 #          randomizedItems:
 #          - position: [12, 5, 0]
@@ -2117,17 +2121,22 @@ ufos:
     battlescapeTerrainData:
       name: PABDUCT
       mapDataSets:
-        - BLANKS
-        - U_EXT01
-        - U_WALL01
-        - U_DISEC1
-        - U_OPER1
-        - PUFOL83
-        - PUFOL83-B
+      - BLANKS
+      - IDT_A1UFO_FLOOR3
+      - IDT_A1UFO_WALLS3
+      - IDT_A1UFO_CLIMB1
+      - IDT_A1UFO_RAMPS1
+      - IDT_A1UFO_EXTWEAPONS1
+      - IDT_A1UFO_DOORS1
+      - IDT_A1UFO_TECHTIER1
+      - IDT_A1UFO_TECHTIER2
+      - IDT_A1UFO_TECHTIER3
+      - IDT_A1UFO_TECHTIER4
+      - IDT_A1UFO_TECHTIER5
       mapBlocks:
         - name: PABDUCT
           width: 20
-          length: 10
+          length: 20
   - type: STR_SPACE_STATION
     size: STR_SMALL
     sprite: 1

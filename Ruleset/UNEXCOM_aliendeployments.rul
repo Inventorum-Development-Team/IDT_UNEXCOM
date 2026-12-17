@@ -4325,7 +4325,7 @@ alienDeployments:
     length: 90
     height: 20
     civiliansByType:
-      STR_ALLIED_SOVIET_COSMONAUT: 10
+      STR_ALLIED_SOVIET_COSMONAUT: 30
     terrains:
       - IDT_MOON_OPERATION_DEVASTATION
     alert: STR_OPERATION_DEVASTATION_ALERT
@@ -4348,7 +4348,7 @@ alienDeployments:
     data: *AlienSpaceBaseDefenders
     width: 80
     length: 80
-    height: 10
+    height: 16
     terrains:
       - IDT_MARS
     shade: 10
@@ -4369,10 +4369,10 @@ alienDeployments:
     data: *AlienSpaceBaseDefenders
     width: 80
     length: 80
-    height: 10
+    height: 16
     civiliansByType:
-      STR_ALLIED_SOVIET_COSMONAUT: 5
-      STR_ALLIED_AMERICAN_ASTRONAUT: 5
+      STR_ALLIED_SOVIET_COSMONAUT: 20
+      STR_ALLIED_AMERICAN_ASTRONAUT: 20
     terrains:
       - MARS
     shade: 8
@@ -4392,11 +4392,11 @@ alienDeployments:
   - type: STR_MARS_THE_FINAL_ASSAULT
     height: 2
     data: *AlienSpaceBaseDefenders
-    width: 60
-    length: 60
+    width: 80
+    length: 80
     civiliansByType:
-      STR_ALLIED_SOVIET_COSMONAUT: 5
-      STR_ALLIED_AMERICAN_ASTRONAUT: 5
+      STR_ALLIED_SOVIET_COSMONAUT: 20
+      STR_ALLIED_AMERICAN_ASTRONAUT: 20
     terrains:
       - UBASE_MARS
     shade: 5
@@ -5333,14 +5333,14 @@ alienDeployments:
     duration: [288,312]
     markerName: STR_TERRORIST_HQ_MARKER
     startingCondition: STR_TERRORIST_MISSION
-    civilians: 3
+    civilians: 5
 #### End Section
 ############
 ##### Allied Counter Terror Sites Mission
   - type: STR_AMERICAN_OPERATIONS_MISSION
-    width: 60
-    length: 60
-    height: 10
+    width: 80
+    length: 80
+    height: 16
     customUfo: STR_LARGE_SCOUT
     terrains: &AlliedOperationTerrains
       - MOUNTGRASS
@@ -5354,11 +5354,11 @@ alienDeployments:
       - FORESTSWAMP
       - RURAL
     civiliansByType: &AmericanTroopers
-      STR_AMERICAN_RIFLEMAN: 4
-      STR_AMERICAN_ASSAULT: 4
-      STR_AMERICAN_SUPPORT: 4
-      STR_AMERICAN_ELITE: 6
-      STR_PATTON_TANK: 2
+      STR_AMERICAN_RIFLEMAN: 6
+      STR_AMERICAN_ASSAULT: 6
+      STR_AMERICAN_SUPPORT: 6
+      STR_AMERICAN_ELITE: 9
+      STR_PATTON_TANK: 3
     alert: STR_AMERICAN_OPERATIONS_ALERT
     alertBackground: AMERICAN_OPERATIONS_MISSION_ALERT_BACKGROUND
     alertDescription: STR_AMERICAN_OPERATIONS_MISSION_DESCRIPTION
@@ -5449,17 +5449,17 @@ alienDeployments:
             - STR_THERMONUCLEAR_PROJECTILE_LAUNCHER_MAGAZINE
             - STR_THERMONUCLEAR_PROJECTILE_LAUNCHER_MAGAZINE
   - type: STR_EUROPEAN_OPERATIONS_MISSION
-    width: 60
-    length: 60
-    height: 10
+    width: 80
+    length: 80
+    height: 16
     customUfo: STR_LARGE_SCOUT
     terrains: *AlliedOperationTerrains
     civiliansByType: &EuropeanTroopers
-      STR_EUROPEAN_RIFLEMAN: 4
-      STR_EUROPEAN_ASSAULT: 4
-      STR_EUROPEAN_SUPPORT: 4
-      STR_EUROPEAN_ELITE: 6
-      STR_LEOPARD_TANK: 2
+      STR_EUROPEAN_RIFLEMAN: 6
+      STR_EUROPEAN_ASSAULT: 6
+      STR_EUROPEAN_SUPPORT: 6
+      STR_EUROPEAN_ELITE: 9
+      STR_LEOPARD_TANK: 3
     alert: STR_EUROPEAN_OPERATIONS_ALERT
     alertBackground: EUROPEAN_OPERATIONS_MISSION_ALERT_BACKGROUND
     alertDescription: STR_EUROPEAN_OPERATIONS_MISSION_DESCRIPTION
@@ -5472,17 +5472,17 @@ alienDeployments:
     despawnPenalty: 400
     data: *AlliedOperationData
   - type: STR_SOVIET_OPERATIONS_MISSION
-    width: 60
-    length: 60
-    height: 10
+    width: 80
+    length: 80
+    height: 16
     customUfo: STR_LARGE_SCOUT
     terrains: *AlliedOperationTerrains
     civiliansByType: &SovietTroopers
-      STR_SOVIET_RIFLEMAN: 4
-      STR_SOVIET_ASSAULT: 4
-      STR_SOVIET_SUPPORT: 4
-      STR_SOVIET_ELITE: 6
-      STR_T54_TANK: 2
+      STR_SOVIET_RIFLEMAN: 6
+      STR_SOVIET_ASSAULT: 6
+      STR_SOVIET_SUPPORT: 6
+      STR_SOVIET_ELITE: 9
+      STR_T54_TANK: 3
     alert: STR_SOVIET_OPERATIONS_ALERT
     alertBackground: SOVIET_OPERATIONS_MISSION_ALERT_BACKGROUND
     alertDescription: STR_SOVIET_OPERATIONS_MISSION_DESCRIPTION
@@ -5496,9 +5496,9 @@ alienDeployments:
     data: *AlliedOperationData
 ############################################
   - type: STR_AMERICAN_CITY_DEFENSE
-    width: 60
-    length: 60
-    height: 10
+    width: 80
+    length: 80
+    height: 16
     customUfo: STR_TROOP_LANDER
     terrains: &AlliedCityDefenseTerrains
       - CULTA
@@ -5508,24 +5508,24 @@ alienDeployments:
       - INDUSTRIALSLUM
       - COMRCURBAN
     civiliansByType: &AmericanTroopersCityDefense
-      STR_AMERICAN_RIFLEMAN: 4
-      STR_AMERICAN_ASSAULT: 4
-      STR_AMERICAN_SUPPORT: 4
-      STR_AMERICAN_ELITE: 4
-      MALE_CIVILIAN2: 1
-      MALE_CIVILIAN3: 1
-      MALE_CIVILIAN4: 1
-      MALE_CIVILIAN6: 1
-      MALE_CIVILIAN9: 1
-      POLICE_SWAT: 1
-      POLICE_FEMALE_CIVILIAN: 1
-      POLICE_MALE_CIVILIAN: 1
-      FEMALE_CIVILIAN2: 1
-      FEMALE_CIVILIAN3: 1
-      FEMALE_CIVILIAN4: 1
-      FEMALE_CIVILIAN7: 1
-      FEMALE_CIVILIAN8: 1
-      STR_PATTON_TANK: 4
+      STR_AMERICAN_RIFLEMAN: 6
+      STR_AMERICAN_ASSAULT: 6
+      STR_AMERICAN_SUPPORT: 6
+      STR_AMERICAN_ELITE: 6
+      MALE_CIVILIAN2: 2
+      MALE_CIVILIAN3: 2
+      MALE_CIVILIAN4: 2
+      MALE_CIVILIAN6: 2
+      MALE_CIVILIAN9: 2
+      POLICE_SWAT: 2
+      POLICE_FEMALE_CIVILIAN: 2
+      POLICE_MALE_CIVILIAN: 2
+      FEMALE_CIVILIAN2: 2
+      FEMALE_CIVILIAN3: 2
+      FEMALE_CIVILIAN4: 2
+      FEMALE_CIVILIAN7: 2
+      FEMALE_CIVILIAN8: 2
+      STR_PATTON_TANK: 6
     alert: STR_AMERICAN_OPERATIONS_ALERT
     alertBackground: TERROR_SITE_ALERT_BACKGROUND
     alertDescription: STR_AMERICAN_CITY_DEFENSE_DESCRIPTION
@@ -5538,30 +5538,30 @@ alienDeployments:
     despawnPenalty: 600
     data: *AlliedOperationData
   - type: STR_EUROPEAN_CITY_DEFENSE
-    width: 60
-    length: 60
-    height: 10
+    width: 80
+    length: 80
+    height: 16
     customUfo: STR_TROOP_LANDER
     terrains: *AlliedCityDefenseTerrains
     civiliansByType: &EuropeanTroopersCityDefense
-      STR_EUROPEAN_RIFLEMAN: 4
-      STR_EUROPEAN_ASSAULT: 4
-      STR_EUROPEAN_SUPPORT: 4
-      STR_EUROPEAN_ELITE: 4
-      MALE_CIVILIAN2: 1
-      MALE_CIVILIAN3: 1
-      MALE_CIVILIAN4: 1
-      MALE_CIVILIAN6: 1
-      STR_HUMAN_SUIT_BLACK_1: 1
-      STR_HUMAN_SUIT_BLACK_2: 1
-      POLICE_FEMALE_CIVILIAN: 1
-      POLICE_MALE_CIVILIAN: 1
-      FEMALE_CIVILIAN2: 1
-      FEMALE_CIVILIAN3: 1
-      FEMALE_CIVILIAN4: 1
-      FEMALE_CIVILIAN10: 1
-      FEMALE_CIVILIAN13: 1
-      STR_LEOPARD_TANK: 4
+      STR_EUROPEAN_RIFLEMAN: 6
+      STR_EUROPEAN_ASSAULT: 6
+      STR_EUROPEAN_SUPPORT: 6
+      STR_EUROPEAN_ELITE: 6
+      MALE_CIVILIAN2: 2
+      MALE_CIVILIAN3: 2
+      MALE_CIVILIAN4: 2
+      MALE_CIVILIAN6: 2
+      STR_HUMAN_SUIT_BLACK_1: 2
+      STR_HUMAN_SUIT_BLACK_2: 2
+      POLICE_FEMALE_CIVILIAN: 6
+      POLICE_MALE_CIVILIAN: 6
+      FEMALE_CIVILIAN2: 2
+      FEMALE_CIVILIAN3: 2
+      FEMALE_CIVILIAN4: 2
+      FEMALE_CIVILIAN10: 2
+      FEMALE_CIVILIAN13: 2
+      STR_LEOPARD_TANK: 6
     alert: STR_EUROPEAN_OPERATIONS_ALERT
     alertBackground: TERROR_SITE_ALERT_BACKGROUND
     alertDescription: STR_EUROPEAN_CITY_DEFENSE_DESCRIPTION
@@ -5574,30 +5574,30 @@ alienDeployments:
     despawnPenalty: 600
     data: *AlliedOperationData
   - type: STR_SOVIET_CITY_DEFENSE
-    width: 60
-    length: 60
-    height: 10
+    width: 80
+    length: 80
+    height: 16
     customUfo: STR_TROOP_LANDER
     terrains: *AlliedCityDefenseTerrains
     civiliansByType: &SovietTroopersCityDefense
-      STR_SOVIET_RIFLEMAN: 4
-      STR_SOVIET_ASSAULT: 4
-      STR_SOVIET_SUPPORT: 4
-      STR_SOVIET_ELITE: 4
-      MALE_CIVILIAN2: 1
-      MALE_CIVILIAN3: 1
-      MALE_CIVILIAN4: 1
-      MALE_CIVILIAN6: 1
-      MALE_CIVILIAN9: 1
-      MALE_CIVILIAN10: 1
-      POLICE_FEMALE_CIVILIAN: 1
-      POLICE_MALE_CIVILIAN: 1
-      FEMALE_CIVILIAN2: 1
-      FEMALE_CIVILIAN3: 1
-      FEMALE_CIVILIAN4: 1
-      FEMALE_CIVILIAN7: 1
-      FEMALE_CIVILIAN8: 1
-      STR_T54_TANK: 4
+      STR_SOVIET_RIFLEMAN: 6
+      STR_SOVIET_ASSAULT: 6
+      STR_SOVIET_SUPPORT: 6
+      STR_SOVIET_ELITE: 6
+      MALE_CIVILIAN2: 2
+      MALE_CIVILIAN3: 2
+      MALE_CIVILIAN4: 2
+      MALE_CIVILIAN6: 2
+      MALE_CIVILIAN9: 2
+      MALE_CIVILIAN10: 2
+      POLICE_FEMALE_CIVILIAN: 6
+      POLICE_MALE_CIVILIAN: 6
+      FEMALE_CIVILIAN2: 2
+      FEMALE_CIVILIAN3: 2
+      FEMALE_CIVILIAN4: 2
+      FEMALE_CIVILIAN7: 2
+      FEMALE_CIVILIAN8: 2
+      STR_T54_TANK: 6
     alert: STR_SOVIET_OPERATIONS_ALERT
     alertBackground: TERROR_SITE_ALERT_BACKGROUND
     alertDescription: STR_SOVIET_CITY_DEFENSE_DESCRIPTION
@@ -5612,16 +5612,16 @@ alienDeployments:
 #
 #############################################
   - type: STR_AMERICAN_TANK_BATTLE_MISSION
-    width: 60
-    length: 60
-    height: 10
+    width: 80
+    length: 80
+    height: 16
     race: STR_ALIEN_TANK_BATTALION
     terrains: *AlliedOperationTerrains
     civiliansByType: &AmericanTankBattalion
-      STR_PATTON_TANK: 10
-      STR_SHERIDAN_TANK_NPC: 8
-      STR_AMERICAN_SUPPORT: 4
-      STR_AMERICAN_ELITE: 4
+      STR_PATTON_TANK: 15
+      STR_SHERIDAN_TANK_NPC: 12
+      STR_AMERICAN_SUPPORT: 6
+      STR_AMERICAN_ELITE: 6
     alert: STR_AMERICAN_OPERATIONS_ALERT
     alertBackground: AMERICAN_OPERATIONS_MISSION_ALERT_BACKGROUND
     alertDescription: STR_AMERICAN_OPERATIONS_MISSION_DESCRIPTION
@@ -5634,16 +5634,16 @@ alienDeployments:
     despawnPenalty: 400
     data: *AlliedOperationData
   - type: STR_EUROPEAN_TANK_BATTLE_MISSION
-    width: 60
-    length: 60
-    height: 10
+    width: 80
+    length: 80
+    height: 16
     race: STR_ALIEN_TANK_BATTALION
     terrains: *AlliedOperationTerrains
     civiliansByType: &EuropeanTankBattalion
-      STR_EUROPEAN_SUPPORT: 4
-      STR_EUROPEAN_ELITE: 4
-      STR_SALADIN_CAR_NPC: 8
-      STR_LEOPARD_TANK: 10
+      STR_EUROPEAN_SUPPORT: 6
+      STR_EUROPEAN_ELITE: 6
+      STR_SALADIN_CAR_NPC: 12
+      STR_LEOPARD_TANK: 15
     alert: STR_EUROPEAN_OPERATIONS_ALERT
     alertBackground: EUROPEAN_OPERATIONS_MISSION_ALERT_BACKGROUND
     alertDescription: STR_EUROPEAN_OPERATIONS_MISSION_DESCRIPTION
@@ -5656,16 +5656,16 @@ alienDeployments:
     despawnPenalty: 400
     data: *AlliedOperationData
   - type: STR_SOVIET_TANK_BATTLE_MISSION
-    width: 60
-    length: 60
-    height: 10
+    width: 80
+    length: 80
+    height: 16
     race: STR_ALIEN_TANK_BATTALION
     terrains: *AlliedOperationTerrains
     civiliansByType: &SovietTankBattalion
-      STR_SOVIET_SUPPORT: 4
-      STR_SOVIET_ELITE: 4
-      STR_BMP_TANK: 8
-      STR_T54_TANK: 10
+      STR_SOVIET_SUPPORT: 6
+      STR_SOVIET_ELITE: 6
+      STR_BMP_TANK: 12
+      STR_T54_TANK: 15
     alert: STR_SOVIET_OPERATIONS_ALERT
     alertBackground: SOVIET_OPERATIONS_MISSION_ALERT_BACKGROUND
     alertDescription: STR_SOVIET_OPERATIONS_MISSION_DESCRIPTION

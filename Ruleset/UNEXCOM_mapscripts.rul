@@ -650,12 +650,14 @@ mapScripts:
 #      size: 2
 #      executions: 3
     - type: fillArea
+  #### Space Battles
   - type: SPACE
     commands:
      - type: addUFO
      - type: addCraft
        craftName: STR_SPACE_SHUTTLE_ORBITAL
      - type: fillArea
+  #### Mars Final Part
   - type: MARS_OPERATION_DOWNFALL
     commands:
      - type: addBlock

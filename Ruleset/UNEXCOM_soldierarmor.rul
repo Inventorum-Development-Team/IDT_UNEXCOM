@@ -364,8 +364,8 @@ armors:
     rearArmor: 34
     underArmor: 27
     movementType: 0
-    visibilityAtDark: 18
-    visibilityAtDay: 24
+    visibilityAtDark: 38
+    visibilityAtDay: 50
     damageModifier:
       - 0.85
       - 0.5
@@ -394,8 +394,8 @@ armors:
     sideArmor: 51
     rearArmor: 45
     underArmor: 38
-    visibilityAtDark: 24
-    visibilityAtDay: 26
+    visibilityAtDark: 36
+    visibilityAtDay: 40
     forcedTorso: 1
     stats:
       tu: -9
@@ -443,8 +443,8 @@ armors:
     rearArmor: 45
     underArmor: 38
     movementType: 1
-    visibilityAtDark: 24
-    visibilityAtDay: 26
+    visibilityAtDark: 36
+    visibilityAtDay: 46
     damageModifier:
       - 0.75
       - 0.50
@@ -558,8 +558,8 @@ armors:
     rearArmor: 5
     underArmor: 2
     movementType: 0
-    visibilityAtDark: 7
-    visibilityAtDay: 26
+    visibilityAtDark: 38
+    visibilityAtDay: 46
     requires:
       STR_OLYMPUS
     stats: &EarthStats
@@ -597,8 +597,8 @@ armors:
     rearArmor: 5
     underArmor: 2
     movementType: 1
-    visibilityAtDark: 7
-    visibilityAtDay: 26
+    visibilityAtDark: 30
+    visibilityAtDay: 46
     requires:
       STR_ALIENS_ONLY
     stats: &OrbitalStats
@@ -636,8 +636,8 @@ armors:
     rearArmor: 5
     underArmor: 2
     movementType: 0
-    visibilityAtDark: 7
-    visibilityAtDay: 26
+    visibilityAtDark: 36
+    visibilityAtDay: 46
     requires:
       STR_OLYMPUS
     stats: *EarthStats
@@ -668,8 +668,8 @@ armors:
     rearArmor: 10
     underArmor: 8
     movementType: 1
-    visibilityAtDark: 7
-    visibilityAtDay: 26
+    visibilityAtDark: 36
+    visibilityAtDay: 46
     requires:
       STR_ALIENS_ONLY
     stats: *OrbitalStats

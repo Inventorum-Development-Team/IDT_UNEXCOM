@@ -4164,6 +4164,22 @@ terrains:
       - name: SPACE03
         width: 10
         length: 10
+  #### Spaceshuttle on Moon First place on Players position
+  - name: SHUTTLE_GROUND_ALLY
+    mapDataSets:
+      - BLANKS
+      - idtunexcomspaceshuttle
+      - idtladdersandstairs
+      - idtcraftramp1
+    script: MOON_OPERATION_DEVASTATION
+    civilianTypes:
+      - STR_ALLIED_AMERICAN_ASTRONAUT
+      - STR_ALLIED_SOVIET_COSMONAUT
+    mapBlocks:
+      - name: IDTSPACESHUTTLE1ALLY
+        width: 20
+        length: 20
+  #### End of Moon Invasion
   - name: IDT_MARS
     enviroEffects: STR_MARS_ENVIRO
     mapDataSets:
