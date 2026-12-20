@@ -201,6 +201,7 @@ alienDeployments:
             - STR_ALIEN_GRENADE
             - STR_ALIEN_GRENADE
             - STR_ALIEN_GRENADE
+    ########## Heres a plan. It possible to change the base map to a double size 10x10 to 20x20. It will be up to 120x120 Not very Lag.
     width: 60
     length: 60
     height: 2
@@ -214,7 +215,9 @@ alienDeployments:
       music: GMENBASE
   - type: STR_SMALL_SCOUT #ignoreDuplicate
     civilians: 2
-    height: 10
+    length: 70
+    width: 70
+    height: 20
     missionBountyItem: STR_SMALL_SCOUT_ANALYSIS
     data:
       - alienRank: 5
@@ -250,7 +253,9 @@ alienDeployments:
             - STR_MIND_PROBE
   - type: STR_MEDIUM_SCOUT
     civilians: 3
-    height: 10
+    length: 70
+    width: 70
+    height: 20
     missionBountyItem: STR_MEDIUM_SCOUT_ANALYSIS
     data:
       - alienRank: 5
@@ -315,8 +320,9 @@ alienDeployments:
             - STR_FUSION_POWER_CELL_LIGHT
             - STR_FUSION_POWER_CELL_LIGHT
             - STR_MIND_PROBE
-    width: 60
-    length: 60
+    length: 70
+    width: 70
+    height: 20
   - type: STR_LARGE_SCOUT
     civilians: 4
     missionBountyItem: STR_LARGE_SCOUT_ANALYSIS
@@ -447,7 +453,9 @@ alienDeployments:
   - type: STR_HARVESTER
     civilians: 10
     missionBountyItem: STR_HARVESTER_ANALYSIS
-    height: 10
+    length: 70
+    width: 70
+    height: 20
     data:
       - alienRank: 5
         lowQty: 5
@@ -602,7 +610,9 @@ alienDeployments:
   - type: STR_ABDUCTOR
     civilians: 6
     missionBountyItem: STR_ABDUCTOR_ANALYSIS
-    height: 10
+    length: 70
+    width: 70
+    height: 20
     data:
       - alienRank: 5
         lowQty: 3
@@ -754,9 +764,9 @@ alienDeployments:
   - type: STR_TERROR_SHIP
     civilians: 10
     missionBountyItem: STR_TERROR_SHIP_ANALYSIS
+    length: 70
+    width: 70
     height: 20
-    length: 60
-    width: 60
     data:
       - alienRank: 5
         lowQty: 4
@@ -1158,7 +1168,9 @@ alienDeployments:
   - type: STR_SUPPLY_SHIP
     civilians: 5
     missionBountyItem: STR_SUPPLY_SHIP_ANALYSIS
-    height: 10
+    length: 70
+    width: 70
+    height: 20
     data:
       - alienRank: 5
         lowQty: 5
@@ -1384,9 +1396,9 @@ alienDeployments:
             - STR_HEAVY_PLASMA
             - STR_HEAVY_PLASMA_CLIP
             - STR_HEAVY_PLASMA_CLIP
-    width: 60
-    length: 60
-    height: 10
+    length: 70
+    width: 70
+    height: 20
     missionBountyItem: STR_EXCAVATOR_ANALYSIS
   - type: STR_FIGHTER_SHIP
     data:
@@ -1416,10 +1428,10 @@ alienDeployments:
             - STR_PLASMA_PISTOL
             - STR_PLASMA_PISTOL_CLIP
             - STR_PLASMA_PISTOL_CLIP
-    width: 40
-    length: 40
+    length: 70
+    width: 70
+    height: 20
     civilians: 3
-    height: 10
     missionBountyItem: STR_FIGHTER_SHIP_ANALYSIS
   - type: STR_SENTRY_SHIP
     data:
@@ -1505,10 +1517,10 @@ alienDeployments:
             - STR_STUN_BOMB
             - STR_STUN_BOMB
             - STR_STUN_BOMB
-    width: 40
-    length: 40
+    length: 70
+    width: 70
+    height: 20
     civilians: 5
-    height: 10
     missionBountyItem: STR_SENTRY_SHIP_ANALYSIS
   - type: STR_LAB_SHIP
     data:
@@ -1689,10 +1701,10 @@ alienDeployments:
             - STR_BLASTER_BOMB
             - STR_BLASTER_BOMB
             - STR_BLASTER_BOMB
-    width: 60
-    length: 60
+    length: 70
+    width: 70
+    height: 20
     civilians: 6
-    height: 10
     missionBountyItem: STR_LAB_SHIP_ANALYSIS
   - type: STR_TERROR_MISSION
     data: &TERROR_MISSION_ALIEN_RANKS
@@ -1865,8 +1877,8 @@ alienDeployments:
             []
           -
             []
-    width: 60
-    length: 60
+    width: 70
+    length: 70
     height: 20
     civilians: 16
     terrains:
@@ -1887,8 +1899,8 @@ alienDeployments:
     despawnPenalty: 500
   - type: STR_TERROR_MISSION_INDUSTRIAL
     data: *TERROR_MISSION_ALIEN_RANKS
-    width: 60
-    length: 60
+    width: 70
+    length: 70
     height: 20
     civilians: 16
     terrains:
@@ -1906,8 +1918,8 @@ alienDeployments:
     despawnPenalty: 500
   - type: STR_TERROR_MISSION_SNOW
     data: *TERROR_MISSION_ALIEN_RANKS
-    width: 50
-    length: 50
+    length: 70
+    width: 70
     height: 20
     civilians: 16
     terrains:
@@ -1923,8 +1935,8 @@ alienDeployments:
     despawnPenalty: 500
   - type: STR_TERROR_MISSION_RURAL
     data: *TERROR_MISSION_ALIEN_RANKS
-    width: 60
-    length: 60
+    length: 70
+    width: 70
     height: 20
     civilians: 16
     terrains:
@@ -1940,8 +1952,8 @@ alienDeployments:
     despawnPenalty: 500
   - type: STR_TERROR_MISSION_ISLAND
     data: *TERROR_MISSION_ALIEN_RANKS
-    width: 60
-    length: 60
+    length: 70
+    width: 70
     height: 20
     civilians: 16
     terrains:
@@ -1958,8 +1970,8 @@ alienDeployments:
     despawnPenalty: 500
   - type: STR_TERROR_MISSION_PORT
     data: *TERROR_MISSION_ALIEN_RANKS
-    width: 60
-    length: 60
+    length: 70
+    width: 70
     height: 20
     civilians: 16
     terrains:
@@ -1976,8 +1988,8 @@ alienDeployments:
     despawnPenalty: 500
   - type: STR_TERROR_MISSION_AIRPORT
     data: *TERROR_MISSION_ALIEN_RANKS
-    width: 60
-    length: 60
+    length: 70
+    width: 70
     height: 20
     civilians: 16
     terrains:
@@ -5129,14 +5141,14 @@ alienDeployments:
             - STR_ALIEN_LASER_RIFLE_BATTERY
             - STR_GRENADE
             - STR_GRENADE
-    width: 60
-    length: 60
-    height: 10
-    civilians: 12
+    length: 70
+    width: 70
+    height: 20
+    civilians: 40
     civiliansByType:
-      POLICE_MALE_CIVILIAN: 4
-      POLICE_FEMALE_CIVILIAN: 4
-      POLICE_SWAT: 2
+      POLICE_MALE_CIVILIAN: 8
+      POLICE_FEMALE_CIVILIAN: 8
+      POLICE_SWAT: 8
     terrains:
       - URBAN
       - EXPANDED_TERROR

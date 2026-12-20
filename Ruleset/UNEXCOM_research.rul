@@ -3412,16 +3412,21 @@ research:
   - name: STR_HUMAN_SMALL_LAUNCHER
     cost: 20
     points: 50
+    dependencies:
+      - STR_SMALL_LAUNCHER
     listOrder: 12680
   - name: STR_TERRORIST_FEMALE_CORPSE
     cost: 5
     points: 50
+    needItem: true
     listOrder: 12680
   - name: STR_TERRORIST_MALE_CORPSE
     cost: 5
     points: 50
+    needItem: true
     listOrder: 12680
   - name: STR_TERRORIST_GASMASK_CORPSE
     cost: 5
     points: 50
+    needItem: true
     listOrder: 12680
