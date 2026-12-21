@@ -191,7 +191,7 @@ manufacture:
     time: 1000
     cost: 140000
     requiredItems:
-      STR_ALIEN_ALLOYS: 30
+      STR_ALIEN_ALLOYS: 25
   - name: STR_SCOUT_POWER_ARMOR
     category: STR_PERSONAL_ARMOR
     requires:
@@ -200,8 +200,8 @@ manufacture:
     time: 1000
     cost: 150000
     requiredItems:
-      STR_ALIEN_ALLOYS: 20
-      STR_ELERIUM_115: 5
+      STR_ALIEN_ALLOYS: 15
+      STR_ELERIUM_115: 10
     listOrder: 2711
   - name: STR_SCOUT_FLYING_ARMOR
     category: STR_PERSONAL_ARMOR
@@ -211,8 +211,8 @@ manufacture:
     time: 1000
     cost: 200000
     requiredItems:
-      STR_ALIEN_ALLOYS: 40
-      STR_ELERIUM_115: 12
+      STR_ALIEN_ALLOYS: 20
+      STR_ELERIUM_115: 10
     listOrder: 2712
   - name: STR_POWER_SUIT
     category: STR_PERSONAL_ARMOR
@@ -222,8 +222,8 @@ manufacture:
     time: 1500
     cost: 250000
     requiredItems:
-      STR_ALIEN_ALLOYS: 60
-      STR_ELERIUM_115: 20
+      STR_ALIEN_ALLOYS: 30
+      STR_ELERIUM_115: 15
   - name: STR_FLYING_SUIT
     category: STR_PERSONAL_ARMOR
     requires:
@@ -232,8 +232,8 @@ manufacture:
     time: 2500
     cost: 300000
     requiredItems:
-      STR_ALIEN_ALLOYS: 65
-      STR_ELERIUM_115: 25
+      STR_ALIEN_ALLOYS: 35
+      STR_ELERIUM_115: 20
 ######### Repair Armor
   - name: STR_REPAIR_PERSONAL_ARMOR
     category: STR_PERSONAL_ARMOR
@@ -304,7 +304,7 @@ manufacture:
     cost: 10000
     requiredItems:
       STR_CORPSE_MARAUDER: 1
-      STR_ALIEN_ALLOYS: 20
+      STR_ALIEN_ALLOYS: 10
     producedItems:
       STR_POWER_SUIT: 1
   - name: STR_REPAIR_FLYING_SUIT
@@ -316,7 +316,7 @@ manufacture:
     cost: 12000
     requiredItems:
       STR_CORPSE_PATHFINDER: 1
-      STR_ALIEN_ALLOYS: 24
+      STR_ALIEN_ALLOYS: 15
       STR_ELERIUM_115: 3
     producedItems:
       STR_FLYING_SUIT: 1
@@ -536,12 +536,13 @@ manufacture:
     requiredItems:
       STR_ALIEN_ALLOYS: 30
       STR_ALIEN_CRYSTAL: 10
+#### Energy Tank Laser Gun
   - name: STR_ENERGYCAPACITOR
     category: STR_VEHICLE_WEAPON
     requires:
       - STR_TANK_LASER_CANNON
     space: 25
-    time: 1200
+    time: 600
     cost: 50000
     requiredItems:
       STR_ALIEN_ALLOYS: 30
@@ -551,7 +552,7 @@ manufacture:
       - STR_TANK_LASER_CANNON
       - STR_ELERIUM_115
     space: 25
-    time: 1200
+    time: 600
     cost: 75000
     requiredItems:
       STR_ALIEN_ALLOYS: 50
@@ -561,7 +562,7 @@ manufacture:
       - STR_TANK_LASER_CANNON
       - STR_ELERIUM_FUSION
     space: 25
-    time: 1200
+    time: 600
     cost: 100000
     requiredItems:
       STR_ALIEN_ALLOYS: 30
@@ -574,12 +575,58 @@ manufacture:
       - STR_ELERIUM_FUSION
       - STR_FUSION_CRAFT_WEAPONS
     space: 25
-    time: 1200
+    time: 600
     cost: 250000
     requiredItems:
       STR_ALIEN_ALLOYS: 50
       STR_ELERIUM_115: 50
       STR_ALIEN_CRYSTAL: 10
+##### Laser Mini Battery MG
+  - name: STR_LASERMINIBATTERY1
+    category: STR_VEHICLE_WEAPON
+    requires:
+      - STR_TANK_LASER_CANNON
+    space: 10
+    time: 100
+    cost: 50000
+    requiredItems:
+      STR_ALIEN_ALLOYS: 30
+  - name: STR_LASERMINIBATTERY2
+    category: STR_VEHICLE_WEAPON
+    requires:
+      - STR_TANK_LASER_CANNON
+      - STR_ELERIUM_115
+    space: 10
+    time: 200
+    cost: 75000
+    requiredItems:
+      STR_ALIEN_ALLOYS: 50
+  - name: STR_LASERMINIBATTERY3
+    category: STR_VEHICLE_WEAPON
+    requires:
+      - STR_TANK_LASER_CANNON
+      - STR_ELERIUM_FUSION
+    space: 10
+    time: 300
+    cost: 100000
+    requiredItems:
+      STR_ALIEN_ALLOYS: 30
+      STR_ELERIUM_115: 30
+  - name: STR_LASERMINIBATTERY4
+    category: STR_VEHICLE_WEAPON
+    requires:
+      - STR_TANK_LASER_CANNON
+      - STR_ALLOY_MANUFACTURING
+      - STR_ELERIUM_FUSION
+      - STR_FUSION_CRAFT_WEAPONS
+    space: 10
+    time: 400
+    cost: 250000
+    requiredItems:
+      STR_ALIEN_ALLOYS: 50
+      STR_ELERIUM_115: 50
+      STR_ALIEN_CRYSTAL: 10
+###### End of Laser Tank Weapons
   - name: STR_73MMROUNDSS4
     category: STR_VEHICLE_WEAPON
     requires:
@@ -725,4 +772,4 @@ manufacture:
     time: 1200
     cost: 700000
     requiredItems:
-      STR_ALIEN_ALLOYS: 300
+      STR_ALIEN_ALLOYS: 100
