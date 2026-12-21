@@ -1147,6 +1147,7 @@ items:
     vaporProbabilitySurface: 100
   - type: STR_ENERGYCAPACITOR
     categories: [STR_TANKS, STR_UNEXCOM_TECH, STR_LIGHT_TANKS]
+    size: 0.04
     costSell: 50000
     weight: 75
     battleType: 2
@@ -1167,6 +1168,7 @@ items:
     listOrder: 1419
   - type: STR_ENERGYENHANCEDBATTERY
     categories: [STR_TANKS, STR_UNEXCOM_TECH, STR_LIGHT_TANKS]
+    size: 0.04
     costSell: 55000
     weight: 80
     battleType: 2
@@ -1188,6 +1190,7 @@ items:
     listOrder: 1419
   - type: STR_ENERGYE115BATTERY
     categories: [STR_TANKS, STR_UNEXCOM_TECH, STR_LIGHT_TANKS]
+    size: 0.04
     costSell: 750000
     weight: 75
     battleType: 2
@@ -1210,6 +1213,7 @@ items:
     listOrder: 1419
   - type: STR_ENERGYTURBOMODULE1
     categories: [STR_TANKS, STR_UNEXCOM_TECH, STR_LIGHT_TANKS]
+    size: 0.08
     costSell: 100000
     weight: 150
     battleType: 2
@@ -1260,6 +1264,7 @@ items:
     listOrder: 1419
   - type: STR_LASERMINIBATTERY1 #ignoreduplicate
     categories: [STR_TANKS, STR_UNEXCOM_TECH, STR_LIGHT_TANKS]
+    size: 0.005
     costSell: 750
     weight: 50
     battleType: 2
@@ -1280,6 +1285,7 @@ items:
     listOrder: 1419
   - type: STR_LASERMINIBATTERY2
     categories: [STR_TANKS, STR_UNEXCOM_TECH, STR_LIGHT_TANKS]
+    size: 0.005
     costSell: 750
     weight: 50
     battleType: 2
@@ -1302,6 +1308,7 @@ items:
     listOrder: 1419
   - type: STR_LASERMINIBATTERY3
     categories: [STR_TANKS, STR_UNEXCOM_TECH, STR_LIGHT_TANKS]
+    size: 0.005
     costSell: 750
     weight: 50
     battleType: 2
@@ -1324,6 +1331,7 @@ items:
     listOrder: 1419
   - type: STR_LASERMINIBATTERY4
     categories: [STR_TANKS, STR_UNEXCOM_TECH, STR_LIGHT_TANKS]
+    size: 0.005
     costSell: 750
     weight: 110
     battleType: 2
@@ -1378,6 +1386,7 @@ items:
     transferTime: 120
     listOrder: 1401
   - type: STR_ONTOS6XRECOILESSGUN
+    size: 1
     costSell: 5000
     weight: 1
     bigSprite: 2500
