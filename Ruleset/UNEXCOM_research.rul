@@ -3430,3 +3430,27 @@ research:
     points: 50
     needItem: true
     listOrder: 12680
+  - name: STR_ULTIMATE_CRAFT
+    cost: 99999
+    points: 100
+    dependencies:
+      - STR_TECH_LOCK_RESTRICT
+  - name: STR_LARGE_RADAR_SYSTEM
+    cost: 99999
+    points: 100
+    dependencies:
+      - STR_TECH_LOCK_RESTRICT
+  - name: STR_HOVERTANK_PLASMA
+    cost: 99999
+    points: 100
+    dependencies:
+      - STR_TECH_LOCK_RESTRICT
+  - name: STR_HOVERTANK_LAUNCHER
+    cost: 99999
+    points: 100
+    dependencies:
+      - STR_TECH_LOCK_RESTRICT
+  - name: STR_TECH_LOCK_RESTRICT
+    cost: 99999
+    points: 100
+    needItem: true

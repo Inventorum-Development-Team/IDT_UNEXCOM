@@ -3878,9 +3878,13 @@ ufopaedia:
     listOrder: 8100
   - id: STR_HOVERTANK_PLASMA
     section: STR_VEHICLES
+    requires:
+      - STR_TECH_LOCK_RESTRICT
     listOrder: 8200
   - id: STR_HOVERTANK_LAUNCHER
     section: STR_VEHICLES
+    requires:
+      - STR_TECH_LOCK_RESTRICT
     listOrder: 8201
   - id: STR_APCHWPVEHICLE1
     type_id: 5
@@ -5037,6 +5041,7 @@ ufopaedia:
   - id: STR_UNTXT1
     requires:
       - STR_IMPROVED_VTOL_TRANSPORT
+      - STR_UNTXT1
     type_id: 1
     section: STR_XCOM_CRAFTS
     text: STR_UNTXT1WIKI
@@ -5057,10 +5062,11 @@ ufopaedia:
       - STR_IMPROVED_VTOL_TRANSPORT
       - STR_UFO_CONSTRUCTION
       - STR_UNITED_WE_STAND_RESEARCH
+      - STR_UNTXT2
     type_id: 1
     section: STR_XCOM_CRAFTS
     text: STR_UNTXT2WIKI
-    listOrder: 17005
+    listOrder: 17006
     rect_stats:
       x: 5
       y: 125

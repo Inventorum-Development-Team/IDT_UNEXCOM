@@ -2747,8 +2747,8 @@ units:
     aggression: 4
     builtInWeaponSets:
       -
-        - STR_105MM_CANNON
-        - STR_M60
+        - STR_7_62MM_NATO_LMG_X50
+        - STR_7_62MM_NATO_LMG_X50
         - STR_7_62MM_NATO_LMG_X50
         - STR_7_62MM_NATO_LMG_X50
   - type: STR_SHERIDAN_TANK_NPC
@@ -2774,9 +2774,9 @@ units:
     energyRecovery: 50
     builtInWeaponSets:
       -
-        - STR_M81E1
         - STR_152MM_CANNON_SHELLS
-        - STR_SHILLELAGH
+        - STR_152MM_CANNON_SHELLS
+        - STR_MGM51_MISSILE
         - STR_MGM51_MISSILE
 ###################################
 ######## EUROPEAN ALLIES #########
@@ -2967,8 +2967,7 @@ units:
     aggression: 6
     builtInWeaponSets:
       -
-        - STR_105MM_CANNON
-        - STR_FN_MAG
+        - STR_7_62MM_NATO_LMG_X50
         - STR_7_62MM_NATO_LMG_X50
         - STR_7_62MM_NATO_LMG_X50
   - type: STR_SALADIN_CAR_NPC
@@ -2994,9 +2993,11 @@ units:
     energyRecovery: 50
     builtInWeaponSets:
       -
-        - STR_L5A1_GUN
         - STR_76MM_CANNON_SHELLS
-        - STR_M1919A4_MACHINEGUN
+        - STR_76MM_CANNON_SHELLS
+        - STR_76MM_CANNON_SHELLS
+        - STR_M1919A4_AMMO_BOX
+        - STR_M1919A4_AMMO_BOX
         - STR_M1919A4_AMMO_BOX
 ###################################
 ######## SOVIET ALLIES  ##########
@@ -3190,8 +3191,8 @@ units:
     aggression: 3
     builtInWeaponSets:
       -
-        - STR_100MM_CANNON
-        - STR_PKT_MACHINEGUN
+        - STR_PKT_AMMO_BOX
+        - STR_PKT_AMMO_BOX
         - STR_PKT_AMMO_BOX
   - type: STR_BMP_TANK
     race: STR_ALLIED_FORCES
@@ -3218,10 +3219,10 @@ units:
     aggression: 3
     builtInWeaponSets:
       -
-        - STR_2A28_GROM
         - STR_73MM_CANNON_SHELLS
         - STR_73MM_CANNON_SHELLS
-        - STR_PKT_MACHINEGUN
+        - STR_73MM_CANNON_SHELLS
+        - STR_PKT_AMMO_BOX
         - STR_PKT_AMMO_BOX
         - STR_PKT_AMMO_BOX
 ############################################
