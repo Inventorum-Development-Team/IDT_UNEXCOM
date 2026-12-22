@@ -1091,7 +1091,7 @@ items:
     battleType: 1
     bulletSprite: 4
     #damageType: 5
-    twoHanded: true
+    twoHanded: false
     recover: false
     #arcingShot: true
     maxRange: 200
@@ -1138,7 +1138,7 @@ items:
     bulletSprite: 4
     #arcingShot: true
     #damageType: 5
-    twoHanded: true
+    twoHanded: false
     recover: false
     maxRange: 200
     snapRange: 29
@@ -1184,7 +1184,7 @@ items:
     bulletSprite: 4
     #arcingShot: true
     #damageType: 5
-    twoHanded: true
+    twoHanded: false
     recover: false
     maxRange: 200
     snapRange: 29
@@ -1250,7 +1250,8 @@ items:
     attraction: 10
     listOrder: 2036
   - type: STR_HIND_ROCKETS
-    tuAimed: 5
+    tuAimed: 1
+    tuSnap: 1
     accuracyAimed: 100
     power: 100
     blastRadius: 5
