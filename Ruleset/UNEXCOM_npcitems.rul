@@ -1087,7 +1087,8 @@ items:
     #tuAuto: 30
     tuSnap: 20
     #autoShots: 6
-    clipSize: 50
+    compatibleAmmo:
+      - STR_105MM_CANNON_AMMO1
     battleType: 1
     bulletSprite: 4
     #damageType: 5
@@ -1103,16 +1104,6 @@ items:
     invHeight: 3
     hitSound: 4332
     hitAnimation: 0
-    power: 105
-    damageType: 3
-    damageAlter:
-      RandomType: 2
-      IgnoreOverKill: false
-      ToTile: 0.66
-      ToArmorPre: 1.2
-      FixRadius: -1
-      RadiusReduction: 50
-    #sprayWaypoints: 2
     #listOrder: 2116
     kneelBonus: 110
     fixedWeapon: true
@@ -1125,7 +1116,7 @@ items:
     bigSprite: 2511
     floorSprite: 0
     handSprite: 0
-    #bulletSprite: 4
+    bulletSprite: 4
     fireSound: 4330
     bulletSpeed: 10
     #accuracyAuto: 65
@@ -1133,12 +1124,12 @@ items:
     #tuAuto: 30
     tuSnap: 20
     #autoShots: 6
-    clipSize: 45
+    compatibleAmmo:
+      - STR_100MM_CANNON_AMMO1
     battleType: 1
-    bulletSprite: 4
     #arcingShot: true
     #damageType: 5
-    twoHanded: false
+    fixedWeapon: true
     recover: false
     maxRange: 200
     snapRange: 29
@@ -1149,19 +1140,9 @@ items:
     invHeight: 3
     hitSound: 4332
     hitAnimation: 0
-    power: 100
-    damageType: 3
-    damageAlter:
-      RandomType: 2
-      IgnoreOverKill: false
-      ToTile: 1.1
-      ToArmorPre: 0.8
-      FixRadius: -1
-      RadiusReduction: 50
     #sprayWaypoints: 2
     #listOrder: 2116
     kneelBonus: 110
-    fixedWeapon: true
     fixedWeaponShow: true
     defaultInventorySlot: STR_RIGHT_HAND
   - type: STR_2A28_GROM #ignoreDuplicate
@@ -1179,7 +1160,15 @@ items:
     #tuAuto: 30
     tuSnap: 30
     #autoShots: 6
-    clipSize: 40
+    compatibleAmmo:
+      - STR_73MM_CANNON_SHELLS
+      - STR_73MMROUNDSS1 #Armor Piercing
+      - STR_73MMROUNDSS2 #Vertical Explosion
+      - STR_73MMROUNDSS3 #Canister Shells
+      - STR_73MMROUNDSS4 #Depleted Uranium
+      - STR_73MMROUNDSS5 #Alien Alloys
+      - STR_73MMROUNDSS6 #Elerium Tipped
+      - STR_73MMROUNDSS7 #Fusion Shells
     battleType: 1
     bulletSprite: 4
     #arcingShot: true
@@ -1195,15 +1184,6 @@ items:
     invHeight: 3
     hitSound: 4335
     hitAnimation: 0
-    power: 63
-    damageType: 3
-    damageAlter:
-      RandomType: 6
-      ToArmor: 0.7
-      IgnoreSelfDestruct: true
-      ArmorEffectiveness: 0.75
-    #sprayWaypoints: 2
-    #listOrder: 2116
     kneelBonus: 110
     fixedWeapon: true
     fixedWeaponShow: true

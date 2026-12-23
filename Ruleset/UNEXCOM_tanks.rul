@@ -1445,7 +1445,65 @@ items:
     invWidth: 1
     invHeight: 3
     listOrder: 1402
-
+##### Added from NPC Stuff
+##### 100mm Shell
+  - type: STR_100MM_CANNON_AMMO1
+    categories: [STR_TANKS, STR_US_TECH, STR_TANK_AMMO, STR_LIGHT_TANKS]
+    size: 0.01
+    costBuy: 25000
+    costSell: 8000
+    monthlyBuyLimit: 50
+    transferTime: 48
+    weight: 100
+    bigSprite: 2511
+    #handSprite: 120
+    floorSprite: 12
+    hitSound: 4332
+    hitAnimation: 0
+    power: 100
+    damageType: 3
+    damageAlter:
+      RandomType: 2
+      IgnoreOverKill: false
+      ToTile: 1.1
+      ToArmorPre: 0.8
+      FixRadius: -1
+      RadiusReduction: 50
+    clipSize: 20
+    battleType: 2
+    invWidth: 1
+    invHeight: 3
+    listOrder: 1402
+  - type: STR_105MM_CANNON_AMMO1
+    categories: [STR_TANKS, STR_US_TECH, STR_TANK_AMMO, STR_LIGHT_TANKS]
+    requires:
+      - STR_USA_SUPPORT_RESEARCH
+    size: 1
+    costBuy: 25000
+    costSell: 8000
+    monthlyBuyLimit: 50
+    transferTime: 48
+    weight: 100
+    bigSprite: 2510
+    #handSprite: 120
+    floorSprite: 12
+    hitSound: 4332
+    hitAnimation: 0
+    power: 105
+    damageType: 3
+    damageAlter:
+      RandomType: 2
+      IgnoreOverKill: false
+      ToTile: 0.66
+      ToArmorPre: 1.2
+      FixRadius: -1
+      RadiusReduction: 50
+    clipSize: 20
+    battleType: 2
+    invWidth: 1
+    invHeight: 3
+    listOrder: 1402
+##### 105mm Shell
 armors:
 ##################################### Kiro Spot
 # Small explanation about Tank armors:
@@ -1979,5 +2037,4 @@ armors:
     loftempsSet: [ 92, 89, 90, 91 ]
     personalLight: 20
     specialWeapon: STR_TANKCRUSH
-
 #### End file

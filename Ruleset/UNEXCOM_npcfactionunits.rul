@@ -2747,12 +2747,14 @@ units:
     aggression: 4
     builtInWeaponSets:
       -
-        - STR_7_62MM_NATO_LMG_X50
+        - STR_105MM_CANNON_AMMO1
+        - STR_105MM_CANNON_AMMO1
+        - STR_105MM_CANNON_AMMO1
         - STR_7_62MM_NATO_LMG_X50
         - STR_7_62MM_NATO_LMG_X50
         - STR_7_62MM_NATO_LMG_X50
   - type: STR_SHERIDAN_TANK_NPC
-    race: STR_SHERIDAN_TANK
+    race: STR_ALLIED_FORCES
     stats:
       tu: 130
       stamina: 100
@@ -2967,11 +2969,14 @@ units:
     aggression: 6
     builtInWeaponSets:
       -
+        - STR_105MM_CANNON_AMMO1
+        - STR_105MM_CANNON_AMMO1
+        - STR_105MM_CANNON_AMMO1
         - STR_7_62MM_NATO_LMG_X50
         - STR_7_62MM_NATO_LMG_X50
         - STR_7_62MM_NATO_LMG_X50
   - type: STR_SALADIN_CAR_NPC
-    race: STR_SALADIN_CAR
+    race: STR_ALLIED_FORCES
     stats:
       tu: 110
       stamina: 100
@@ -3191,6 +3196,9 @@ units:
     aggression: 3
     builtInWeaponSets:
       -
+        - STR_100MM_CANNON_AMMO1
+        - STR_100MM_CANNON_AMMO1
+        - STR_100MM_CANNON_AMMO1
         - STR_PKT_AMMO_BOX
         - STR_PKT_AMMO_BOX
         - STR_PKT_AMMO_BOX
