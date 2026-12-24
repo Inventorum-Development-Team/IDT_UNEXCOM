@@ -4928,8 +4928,11 @@ ufopaedia:
       - STR_MI8_UFO
     text: STR_MI8_UFO_UFOPEDIA
     listOrder: 16008
+    ##########
   - id: STR_CARGOTRUCKA
     type_id: 1
+    requires:
+      - STR_CARGOTRUCKA
     section: STR_XCOM_CRAFTS
     text: STR_CARGOTRUCKAWIKI
     listOrder: 17000
@@ -4965,6 +4968,7 @@ ufopaedia:
   - id: STR_CARGOTRUCKC
     requires:
       - STR_TERRORISTS_OPERATIONS
+      - STR_CARGOTRUCKC
     type_id: 1
     section: STR_XCOM_CRAFTS
     text: STR_CARGOTRUCKCWIKI
@@ -5003,6 +5007,7 @@ ufopaedia:
     requires:
       - STR_WEAPON_MODIFICATION
       - STR_TERRORISTS_OPERATIONS
+      - STR_CARGOTRUCKF
     type_id: 1
     section: STR_XCOM_CRAFTS
     text: STR_CARGOTRUCKFWIKI
@@ -5022,6 +5027,7 @@ ufopaedia:
     requires:
       - STR_ON_OUR_OWN
       - STR_UNITED_WE_STAND_RESEARCH
+      - STR_CARGOTRUCKE
     type_id: 1
     section: STR_XCOM_CRAFTS
     text: STR_CARGOTRUCKEWIKI
