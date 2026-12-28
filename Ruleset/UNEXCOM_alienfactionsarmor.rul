@@ -1073,16 +1073,16 @@ armors:
       psiSkill: 0
       melee: 0
     damageModifier:
-      - 1.0
-      - 1.0
-      - 1.1
+      - 0.8
+      - 0.2
+      - 0.9
       - 0.8
       - 1.0
-      - 1.0
+      - 0.5
       - 0.0
-      - 1.0
-      - 1.0
-      - 0.0
+      - 0.1
+      - 1.1
+      - 0.1
   - type: STR_ARTILLERY_TURRET_UC
     allowsKneeling: false
     allowsRunning: false
@@ -1099,10 +1099,10 @@ armors:
      - SECTOPOD_CORPSE_4
      - SECTOPOD_CORPSE_4
     loftempsSet: [ 92, 89, 90, 91 ]
-    frontArmor: 80
-    sideArmor: 80
-    rearArmor: 80
-    underArmor: 50
+    frontArmor: 160
+    sideArmor: 160
+    rearArmor: 160
+    underArmor: 100
     drawingRoutine: 12
     size: 2
     stats:
@@ -1118,16 +1118,16 @@ armors:
       psiSkill: 0
       melee: 0
     damageModifier:
-      - 1.0
-      - 1.0
-      - 1.1
+      - 0.7
+      - 0.2
+      - 0.9
       - 0.8
       - 1.0
-      - 1.0
+      - 0.5
       - 0.0
-      - 1.0
-      - 1.0
-      - 0.0
+      - 0.1
+      - 1.1
+      - 0.1
   - type: STR_PLASMA_TURRET_UC
     allowsMoving: false
     spriteSheet: FLOTILLA.PCK
@@ -1142,10 +1142,10 @@ armors:
      - SECTOPOD_CORPSE_4
      - SECTOPOD_CORPSE_4
     loftempsSet: [ 92, 89, 90, 91 ]
-    frontArmor: 80
-    sideArmor: 80
-    rearArmor: 80
-    underArmor: 50
+    frontArmor: 120
+    sideArmor: 120
+    rearArmor: 120
+    underArmor: 80
     drawingRoutine: 12
     size: 2
     stats:
@@ -1161,16 +1161,16 @@ armors:
       psiSkill: 0
       melee: 0
     damageModifier:
-      - 1.0
-      - 1.0
-      - 1.1
+      - 0.7
+      - 0.2
+      - 0.9
       - 0.8
       - 1.0
-      - 1.0
+      - 0.5
       - 0.0
-      - 1.0
-      - 1.0
-      - 0.0
+      - 0.1
+      - 1.1
+      - 0.1
   - type: STR_HIND_TURRET_ARMOR
     allowsKneeling: false
     allowsRunning: false

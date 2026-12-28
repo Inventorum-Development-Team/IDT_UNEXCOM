@@ -4,14 +4,21 @@
 facilities:
   - type: STR_GENERAL_STORES
     removalTime: 10
+    canBeBuiltOver: true
   - type: STR_WORKSHOP
     removalTime: 10
+    workshops: 60
+    canBeBuiltOver: true
   - type: STR_MIND_SHIELD
     removalTime: 10
+    canBeBuiltOver: true
   - type: STR_LABORATORY
+    labs: 60
     removalTime: 10
+    canBeBuiltOver: true
   - type: STR_ALIEN_CONTAINMENT
     removalTime: 10
+    canBeBuiltOver: true
   - type: STR_HYPER_WAVE_DECODER
     requires:
       - STR_HYPER_WAVE_DECODER
@@ -54,22 +61,24 @@ facilities:
     mapName: XBASE_04
   - type: STR_LIVING_QUARTERS
     storage: 20
+    personnel: 60
     trainingRooms: 10
     rightClickActionType: 4
     removalTime: 10
+    canBeBuiltOver: true
   - override: STR_MISSILE_DEFENSES
     ammoMax: 9
     rearmRate: 3
     removalTime: 10
+    canBeBuiltOver: true
   - override: STR_LASER_DEFENSES
     ammoMax: 8
     rearmRate: 1
     removalTime: 10
+    canBeBuiltOver: true
   - override: STR_PLASMA_DEFENSES
     ammoMax: 8
     rearmRate: 8
     removalTime: 20
-  #override: STR_FUSION_BALL_DEFENSE
-  #ammoMax: 8
-  #rearmRate: 4
+    canBeBuiltOver: true
   ####
