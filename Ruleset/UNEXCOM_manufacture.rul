@@ -5,7 +5,8 @@ manufacture:
 ###### Corpse to Resources #########
   - name: STR_CONVERTCORPSE1
     category: STR_DISASSEMBLE_MANUFACTURE
-    #requires:
+    requires:
+      - STR_MECHTOID_AUTOPSY
     time: 116
     space: 10
     cost: 100
@@ -17,7 +18,8 @@ manufacture:
       STR_PLASMA_BLASTER: 2
   - name: STR_CONVERTCORPSE2
     category: STR_DISASSEMBLE_MANUFACTURE
-    #requires:
+    requires:
+      - STR_PROBE_AUTOPSY
     time: 72
     space: 5
     cost: 100
@@ -28,7 +30,8 @@ manufacture:
       STR_ELERIUM_115: 5
   - name: STR_CONVERTCORPSE3
     category: STR_DISASSEMBLE_MANUFACTURE
-    #requires:
+    requires:
+      - STR_CYBERDISC_AUTOPSY
     time: 116
     space: 10
     cost: 100
@@ -39,7 +42,8 @@ manufacture:
       STR_ELERIUM_115: 15
   - name: STR_CONVERTCORPSE4
     category: STR_DISASSEMBLE_MANUFACTURE
-    #requires:
+    requires:
+      - STR_ARMORED_ALIENS
     time: 72
     space: 5
     cost: 100
@@ -95,7 +99,8 @@ manufacture:
 ######## Salvage Alien Components
   - name: STR_SALVAGEALIENPARTS1
     category: STR_DISASSEMBLE_MANUFACTURE
-   #requires:
+    requires:
+      - STR_UFO_POWER_SOURCE
     time: 72
     space: 10
     cost: 100
@@ -106,7 +111,8 @@ manufacture:
       STR_ELERIUM_115: 15
   - name: STR_SALVAGEALIENPARTS2
     category: STR_DISASSEMBLE_MANUFACTURE
-    #requires:
+    requires:
+      - STR_UFO_NAVIGATION
     time: 72
     space: 10
     cost: 100
@@ -116,7 +122,8 @@ manufacture:
       STR_ALIEN_ALLOYS: 20
   - name: STR_SALVAGEALIENPARTS3
     category: STR_DISASSEMBLE_MANUFACTURE
-    #requires:
+    requires:
+      - STR_EXAMINATION_ROOM
     time: 72
     space: 10
     cost: 100
@@ -126,7 +133,8 @@ manufacture:
       STR_ALIEN_ALLOYS: 10
   - name: STR_SALVAGEALIENPARTS4
     category: STR_DISASSEMBLE_MANUFACTURE
-    #requires:
+    requires:
+      - STR_ALIEN_SURGERY
     time: 72
     space: 10
     cost: 100
@@ -136,7 +144,8 @@ manufacture:
       STR_ALIEN_ALLOYS: 20
   - name: STR_SALVAGEALIENPARTS5
     category: STR_DISASSEMBLE_MANUFACTURE
-    #requires:
+    requires:
+      - STR_ALIEN_ENTERTAINMENT
     time: 72
     space: 10
     cost: 100
@@ -144,6 +153,17 @@ manufacture:
       STR_ALIEN_ENTERTAINMENT: 1
     producedItems:
       STR_ELERIUM_115: 10
+  - name: STR_SALVAGEALIENPARTS8
+    category: STR_DISASSEMBLE_MANUFACTURE
+    requires:
+      - STR_MIND_PROBE
+    time: 72
+    space: 10
+    cost: 100
+    requiredItems:
+      STR_MIND_PROBE: 1
+    producedItems:
+      STR_ELERIUM_115: 5
 ##### Players UNEXCOM Armor
 ##### Soldiers Armor for players
   ##- delete: STR_POWER_SUIT
@@ -200,7 +220,7 @@ manufacture:
     time: 1000
     cost: 150000
     requiredItems:
-      STR_ALIEN_ALLOYS: 15
+      STR_ALIEN_ALLOYS: 20
       STR_ELERIUM_115: 10
     listOrder: 2711
   - name: STR_SCOUT_FLYING_ARMOR
@@ -211,7 +231,7 @@ manufacture:
     time: 1000
     cost: 200000
     requiredItems:
-      STR_ALIEN_ALLOYS: 20
+      STR_ALIEN_ALLOYS: 30
       STR_ELERIUM_115: 10
     listOrder: 2712
   - name: STR_POWER_SUIT
@@ -233,7 +253,7 @@ manufacture:
     cost: 300000
     requiredItems:
       STR_ALIEN_ALLOYS: 35
-      STR_ELERIUM_115: 20
+      STR_ELERIUM_115: 25
 ######### Repair Armor
   - name: STR_REPAIR_PERSONAL_ARMOR
     category: STR_PERSONAL_ARMOR
@@ -545,7 +565,7 @@ manufacture:
     time: 600
     cost: 50000
     requiredItems:
-      STR_ALIEN_ALLOYS: 30
+      STR_ALIEN_ALLOYS: 10
   - name: STR_ENERGYENHANCEDBATTERY
     category: STR_VEHICLE_WEAPON
     requires:
@@ -555,7 +575,7 @@ manufacture:
     time: 600
     cost: 75000
     requiredItems:
-      STR_ALIEN_ALLOYS: 50
+      STR_ALIEN_ALLOYS: 20
   - name: STR_ENERGYE115BATTERY
     category: STR_VEHICLE_WEAPON
     requires:
@@ -565,8 +585,8 @@ manufacture:
     time: 600
     cost: 100000
     requiredItems:
-      STR_ALIEN_ALLOYS: 30
-      STR_ELERIUM_115: 30
+      STR_ALIEN_ALLOYS: 15
+      STR_ELERIUM_115: 20
   - name: STR_ENERGYTURBOMODULE1
     category: STR_VEHICLE_WEAPON
     requires:
@@ -590,7 +610,7 @@ manufacture:
     time: 100
     cost: 50000
     requiredItems:
-      STR_ALIEN_ALLOYS: 30
+      STR_ALIEN_ALLOYS: 5
   - name: STR_LASERMINIBATTERY2
     category: STR_VEHICLE_WEAPON
     requires:
@@ -600,7 +620,7 @@ manufacture:
     time: 200
     cost: 75000
     requiredItems:
-      STR_ALIEN_ALLOYS: 50
+      STR_ALIEN_ALLOYS: 10
   - name: STR_LASERMINIBATTERY3
     category: STR_VEHICLE_WEAPON
     requires:
@@ -610,8 +630,8 @@ manufacture:
     time: 300
     cost: 100000
     requiredItems:
-      STR_ALIEN_ALLOYS: 30
-      STR_ELERIUM_115: 30
+      STR_ALIEN_ALLOYS: 8
+      STR_ELERIUM_115: 8
   - name: STR_LASERMINIBATTERY4
     category: STR_VEHICLE_WEAPON
     requires:
@@ -623,9 +643,9 @@ manufacture:
     time: 400
     cost: 250000
     requiredItems:
-      STR_ALIEN_ALLOYS: 50
-      STR_ELERIUM_115: 50
-      STR_ALIEN_CRYSTAL: 10
+      STR_ALIEN_ALLOYS: 20
+      STR_ELERIUM_115: 20
+      STR_ALIEN_CRYSTAL: 5
 ###### End of Laser Tank Weapons
   - name: STR_73MMROUNDSS4
     category: STR_VEHICLE_WEAPON
@@ -644,7 +664,7 @@ manufacture:
     time: 1200
     cost: 100000
     requiredItems:
-      STR_ALIEN_ALLOYS: 30
+      STR_ALIEN_ALLOYS: 10
   - name: STR_73MMROUNDSS6
     category: STR_VEHICLE_WEAPON
     requires:
@@ -656,7 +676,7 @@ manufacture:
     time: 1200
     cost: 150000
     requiredItems:
-      STR_ELERIUM_115: 30
+      STR_ELERIUM_115: 10
   - name: STR_73MMROUNDSS7
     category: STR_VEHICLE_WEAPON
     requires:
@@ -670,8 +690,8 @@ manufacture:
     time: 1200
     cost: 200000
     requiredItems:
-      STR_ALIEN_ALLOYS: 30
-      STR_ELERIUM_115: 30
+      STR_ALIEN_ALLOYS: 10
+      STR_ELERIUM_115: 10
   - name: STR_76MMROUNDSS4
     category: STR_VEHICLE_WEAPON
     requires:
@@ -690,7 +710,7 @@ manufacture:
     time: 1200
     cost: 150000
     requiredItems:
-      STR_ALIEN_ALLOYS: 30
+      STR_ALIEN_ALLOYS: 10
   - name: STR_76MMROUNDSS6
     category: STR_VEHICLE_WEAPON
     requires:
@@ -702,7 +722,7 @@ manufacture:
     time: 1200
     cost: 150000
     requiredItems:
-      STR_ELERIUM_115: 30
+      STR_ELERIUM_115: 10
   - name: STR_76MMROUNDSS7
     category: STR_VEHICLE_WEAPON
     requires:
@@ -716,8 +736,8 @@ manufacture:
     time: 1200
     cost: 200000
     requiredItems:
-      STR_ALIEN_ALLOYS: 30
-      STR_ELERIUM_115: 30
+      STR_ALIEN_ALLOYS: 10
+      STR_ELERIUM_115: 10
   - name: STR_152MMCANNONSHELLS4
     category: STR_VEHICLE_WEAPON
     requires:
@@ -734,7 +754,7 @@ manufacture:
     time: 1200
     cost: 200000
     requiredItems:
-      STR_ALIEN_ALLOYS: 30
+      STR_ALIEN_ALLOYS: 10
   - name: STR_152MMCANNONSHELLS6
     category: STR_VEHICLE_WEAPON
     requires:
@@ -746,7 +766,7 @@ manufacture:
     time: 1200
     cost: 200000
     requiredItems:
-      STR_ELERIUM_115: 30
+      STR_ELERIUM_115: 10
   - name: STR_152MMCANNONSHELLS7
     category: STR_VEHICLE_WEAPON
     requires:
@@ -760,8 +780,8 @@ manufacture:
     time: 1200
     cost: 200000
     requiredItems:
-      STR_ALIEN_ALLOYS: 30
-      STR_ELERIUM_115: 30
+      STR_ALIEN_ALLOYS: 10
+      STR_ELERIUM_115: 10
   - name: STR_APCHWPVEHICLE2
     category: STR_VEHICLE_WEAPON
     requires:
@@ -772,4 +792,4 @@ manufacture:
     time: 1200
     cost: 700000
     requiredItems:
-      STR_ALIEN_ALLOYS: 100
+      STR_ALIEN_ALLOYS: 40
