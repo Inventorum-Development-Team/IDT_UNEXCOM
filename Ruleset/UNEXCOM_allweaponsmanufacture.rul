@@ -21,6 +21,8 @@ manufacture:
     cost: 4000
     requiredItems:
       STR_ELERIUM_115: 1
+    producedItems:
+      STR_12GAUGE_ELERIUM_SHARDS_X8: 20
     listOrder: 1101
   - name: STR_CARL_GUSTAF_M2_ELERIUM_ROUND
     category: STR_AMMUNITION
@@ -31,6 +33,8 @@ manufacture:
     cost: 4000
     requiredItems:
       STR_ELERIUM_115: 3
+    producedItems:
+      STR_CARL_GUSTAF_M2_ELERIUM_ROUND: 10
     listOrder: 1101
   - name: STR_RPG_EWH_ROCKET
     category: STR_AMMUNITION
@@ -41,6 +45,8 @@ manufacture:
     cost: 4000
     requiredItems:
       STR_ELERIUM_115: 2
+    producedItems:
+      STR_RPG_EWH_ROCKET: 10
     listOrder: 1101
   ####################################################
   ##### SPECIAL FORCES/MERC WEAPON CONVERSION #######
@@ -106,7 +112,7 @@ manufacture:
     cost: 300
     refund: true
     producedItems:
-      STR_5_56MM_NATO_RIFLE_X30: 1
+      STR_5_56MM_NATO_RIFLE_X30: 20
     listOrder: 1101
   - name: STR_M79_THUMPER_CONVERSION
     category: STR_WEAPON_CONVERSION
@@ -353,6 +359,7 @@ manufacture:
     time: 400
     cost: 30000
     listOrder: 1101
+    ##### Alien Alloy Ammunition Set
   - name: STR_FLECHETTE_GRENADE
     category: STR_WEAPON
     requires:
@@ -360,6 +367,8 @@ manufacture:
     space: 2
     time: 40
     cost: 5000
+    producedItems:
+      STR_FLECHETTE_GRENADE: 10
     listOrder: 1103
   - name: STR_ALLOY_PISTOL_AP
     category: STR_AMMUNITION
@@ -368,6 +377,8 @@ manufacture:
     space: 1
     time: 10 #600
     cost: 1000
+    producedItems:
+      STR_ALLOY_PISTOL_AP: 20
     listOrder: 1102
   - name: STR_ALLOY_PISTOL_FL
     category: STR_AMMUNITION
@@ -376,6 +387,8 @@ manufacture:
     space: 1
     time: 10 #600
     cost: 1500
+    producedItems:
+      STR_ALLOY_PISTOL_FL: 20
     listOrder: 1102
   - name: STR_ALLOY_RIFLE_AP
     category: STR_AMMUNITION
@@ -384,6 +397,8 @@ manufacture:
     space: 1
     time: 10 #600
     cost: 1500
+    producedItems:
+      STR_ALLOY_RIFLE_AP: 10
     listOrder: 1102
   - name: STR_ALLOY_RIFLE_FL
     category: STR_AMMUNITION
@@ -392,6 +407,8 @@ manufacture:
     space: 1
     time: 10 #600
     cost: 2000
+    producedItems:
+      STR_ALLOY_RIFLE_FL: 10
     listOrder: 1102
   - name: STR_ALLOY_SHOTGUN_FL
     category: STR_AMMUNITION
@@ -400,6 +417,8 @@ manufacture:
     space: 1
     time: 10 #600
     cost: 2000
+    producedItems:
+      STR_ALLOY_SHOTGUN_FL: 10
     listOrder: 1102
   - name: STR_ALLOY_AUTO_SHOTGUN_FL
     category: STR_AMMUNITION
@@ -408,6 +427,8 @@ manufacture:
     space: 1
     time: 10 #600
     cost: 2000
+    producedItems:
+      STR_ALLOY_AUTO_SHOTGUN_FL: 10
     listOrder: 1102
   - name: STR_30MM_AAG
     category: STR_AMMUNITION
@@ -416,6 +437,8 @@ manufacture:
     space: 1
     time: 10 #600
     cost: 4000
+    producedItems:
+      STR_30MM_AAG: 5
     listOrder: 1102
   - name: STR_ALLOY_HEAVY_AP
     category: STR_AMMUNITION
@@ -424,6 +447,8 @@ manufacture:
     space: 1
     time: 10 #600
     cost: 3000
+    producedItems:
+      STR_ALLOY_HEAVY_AP: 5
     listOrder: 1102
   - name: STR_ALLOY_HEAVY_FL
     category: STR_AMMUNITION
@@ -432,6 +457,8 @@ manufacture:
     space: 1
     time: 10 #600
     cost: 3500
+    producedItems:
+      STR_ALLOY_HEAVY_FL: 10
     listOrder: 1102
   - name: STR_ALLOY_SNIPER_AP
     category: STR_AMMUNITION
@@ -440,6 +467,8 @@ manufacture:
     space: 1
     time: 10 #600
     cost: 2500
+    producedItems:
+      STR_ALLOY_SNIPER_AP: 5
     listOrder: 1102
   - name: STR_ALLOY_SNIPER_FL
     category: STR_AMMUNITION
@@ -448,6 +477,8 @@ manufacture:
     space: 1
     time: 10 #600
     cost: 3000
+    producedItems:
+      STR_ALLOY_SNIPER_FL: 10
     listOrder: 1102
 ######### Misc Items
 ######### Medical Items
@@ -523,6 +554,8 @@ manufacture:
     cost: 10000
     requiredItems:
       STR_ALIEN_ALLOYS: 5
+    producedItems:
+      STR_GAUSS_RIFLE_MAG: 20
   - name: STR_ELECTRIC_RIFLE
     category: STR_SPECIAL_WEAPON1
     requires:
@@ -543,3 +576,5 @@ manufacture:
     cost: 20000
     requiredItems:
       STR_ALIEN_ALLOYS: 3
+    producedItems:
+      STR_ELECTRIC_RIFLE_MAG: 6

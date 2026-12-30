@@ -73,9 +73,9 @@ items:
     categories: [ STR_FIREARMS, STR_SHOTGUNS, STR_CLIPS ]
     requiresBuy:
       - STR_USSR_SUPPORT_RESEARCH
-    size: 0.01
+    size: 0.001
     costBuy: 900
-    costSell: 250
+    costSell: 25
     requiresBuyCountry: STR_RUSSIA
     monthlyBuyLimit: 100
     weight: 3
@@ -104,9 +104,9 @@ items:
     categories: [ STR_FIREARMS, STR_SHOTGUNS, STR_CLIPS ]
     requiresBuy:
       - STR_USSR_SUPPORT_RESEARCH
-    size: 0.1
+    size: 0.001
     costBuy: 900
-    costSell: 250
+    costSell: 25
     requiresBuyCountry: STR_RUSSIA
     monthlyBuyLimit: 400
     weight: 3
@@ -133,9 +133,9 @@ items:
     categories: [ STR_FIREARMS, STR_SHOTGUNS, STR_CLIPS ]
     requiresBuy:
       - STR_USSR_SUPPORT_RESEARCH
-    size: 0.01
+    size: 0.0001
     costBuy: 900
-    costSell: 250
+    costSell: 25
     requiresBuyCountry: STR_RUSSIA
     monthlyBuyLimit: 200
     weight: 3
@@ -194,7 +194,7 @@ items:
     categories: [ STR_FIREARMS, STR_PISTOLS, STR_SMGS, STR_CLIPS ]
     size: 0.005
     costBuy: 200
-    costSell: 100
+    costSell: 20
     requiresBuyCountry: STR_WEST_GERMANY
     monthlyBuyLimit: 200
     weight: 3
@@ -222,7 +222,7 @@ items:
     categories: [ STR_FIREARMS, STR_PISTOLS, STR_SMGS, STR_CLIPS ]
     size: 0.005
     costBuy: 300
-    costSell: 200
+    costSell: 10
     requiresBuyCountry: STR_WEST_GERMANY
     monthlyBuyLimit: 200
     weight: 3
@@ -250,7 +250,7 @@ items:
     refNode: *STR_45_PISTOL_AMMO
     categories: [ STR_FIREARMS, STR_PISTOLS, STR_SMGS, STR_CLIPS ]
     size: 0.005
-    costBuy: 200
+    costBuy: 20
     costSell: 10
     requiresBuyCountry: STR_USA
     monthlyBuyLimit: 200
@@ -283,7 +283,7 @@ items:
     categories: [ STR_FIREARMS, STR_PISTOLS, STR_SMGS, STR_CLIPS ]
     size: 0.005
     costBuy: 300
-    costSell: 230
+    costSell: 23
     requiresBuyCountry: STR_USA
     weight: 3
     bigSprite: 104
@@ -309,9 +309,9 @@ items:
       - STR_556_X20_UNLOCK
     refNode: *STR_5_56MM_NATO_RIFLE_AMMO
     categories: [ STR_FIREARMS, STR_RIFLES, STR_CARBINES, STR_CLIPS ]
-    size: 0.01
+    size: 0.005
     costBuy: 275
-    costSell: 225
+    costSell: 23
     requiresBuyCountry: STR_USA
     monthlyBuyLimit: 200
     weight: 3
@@ -335,8 +335,9 @@ items:
   - type: STR_5_56MM_NATO_RIFLE_X30
     refNode: *STR_5_56MM_NATO_RIFLE_AMMO
     categories: [ STR_FIREARMS, STR_RIFLES, STR_CARBINES, STR_CLIPS ]
-    size: 0.01
-    costSell: 525
+    size: 0.005
+    costBuy: 275
+    costSell: 52
     requiresBuyCountry: STR_USA
     monthlyBuyLimit: 200
     weight: 3
@@ -363,7 +364,7 @@ items:
     requiresBuy:
       - STR_NATO_X5_UNLOCK
     monthlyBuyLimit: 200
-    size: 0.01
+    size: 0.005
     costBuy: 100
     costSell: 75
     requiresBuyCountry: STR_USA
@@ -388,9 +389,9 @@ items:
   - type: STR_7_62MM_NATO_RIFLE_X20
     refNode: *STR_7_62MM_NATO_RIFLE_AMMO
     categories: [ STR_FIREARMS, STR_RIFLES, STR_CARBINES, STR_CLIPS ]
-    size: 0.01
+    size: 0.005
     costBuy: 295
-    costSell: 275
+    costSell: 28
     requiresBuyCountry: STR_USA
     monthlyBuyLimit: 100
     weight: 3
@@ -416,9 +417,9 @@ items:
       - STR_762_X30_UNLOCK
     refNode: *STR_7_62MM_NATO_RIFLE_AMMO
     categories: [ STR_FIREARMS, STR_RIFLES, STR_CARBINES, STR_CLIPS ]
-    size: 0.01
+    size: 0.005
     costBuy: 355
-    costSell: 325
+    costSell: 33
     requiresBuyCountry: STR_USA
     monthlyBuyLimit: 100
     weight: 3
@@ -444,9 +445,9 @@ items:
       - STR_NATO_LMG_UNLOCK
     refNode: *STR_7_62MM_NATO_LMG_AMMO
     categories: [ STR_FIREARMS, STR_LMGS, STR_CLIPS ]
-    size: 0.01
+    size: 0.005
     costBuy: 500
-    costSell: 400
+    costSell: 40
     requiresBuyCountry: STR_USA
     monthlyBuyLimit: 30
     weight: 3
@@ -475,7 +476,7 @@ items:
     categories: [ STR_FIREARMS, STR_LMGS, STR_CLIPS ]
     size: 0.01
     costBuy: 700
-    costSell: 600
+    costSell: 60
     requiresBuyCountry: STR_USA
     monthlyBuyLimit: 50
     weight: 3
@@ -502,9 +503,9 @@ items:
     requiresBuy:
       - STR_SKS
     categories: [ STR_FIREARMS, STR_RIFLES, STR_SNIPER_RIFLES, STR_CLIPS ]
-    size: 0.01
+    size: 0.005
     costBuy: 275
-    costSell: 225
+    costSell: 23
     requiresBuyCountry: STR_RUSSIA
     monthlyBuyLimit: 200
     weight: 1
@@ -529,9 +530,9 @@ items:
       - STR_SOVIET_762_UNLOCK
     refNode: *STR_7_62MM_SOVIET_RIFLE_AMMO
     categories: [ STR_FIREARMS, STR_RIFLES, STR_CARBINES, STR_CLIPS ]
-    size: 0.01
+    size: 0.005
     costBuy: 375
-    costSell: 325
+    costSell: 33
     requiresBuyCountry: STR_RUSSIA
     monthlyBuyLimit: 200
     weight: 3
@@ -556,9 +557,9 @@ items:
       - STR_SOVIET_762_UNLOCK
     refNode: *STR_7_62MM_SOVIET_RIFLE_AMMO
     categories: [ STR_FIREARMS, STR_RIFLES, STR_CARBINES, STR_CLIPS ]
-    size: 0.01
+    size: 0.005
     costBuy: 475
-    costSell: 425
+    costSell: 43
     requiresBuyCountry: STR_RUSSIA
     monthlyBuyLimit: 200
     weight: 4
@@ -583,9 +584,9 @@ items:
     categories: [ STR_FIREARMS, STR_RIFLES, STR_LMGS, STR_CLIPS ]
     requiresBuy:
       - STR_USSR_SUPPORT_RESEARCH
-    size: 0.01
+    size: 0.005
     costBuy: 675
-    costSell: 525
+    costSell: 53
     requiresBuyCountry: STR_RUSSIA
     monthlyBuyLimit: 50
     weight: 5
@@ -610,9 +611,9 @@ items:
     categories: [ STR_FIREARMS, STR_SNIPER_RIFLES, STR_CLIPS ]
     requiresBuy:
       - STR_USSR_SUPPORT_RESEARCH
-    size: 0.01
+    size: 0.005
     costBuy: 675
-    costSell: 525
+    costSell: 53
     requiresBuyCountry: STR_RUSSIA
     monthlyBuyLimit: 200
     weight: 4
@@ -635,7 +636,7 @@ items:
     requiresBuy:
       - STR_12G_X2_UNLOCK
     categories: [ STR_FIREARMS, STR_SHOTGUNS, STR_CLIPS ]
-    size: 0.01
+    size: 0.005
     costBuy: 100
     costSell: 50
     monthlyBuyLimit: 150
@@ -664,7 +665,7 @@ items:
     requiresBuy:
       - STR_12G_X2_UNLOCK
     categories: [ STR_FIREARMS, STR_SHOTGUNS, STR_CLIPS ]
-    size: 0.01
+    size: 0.005
     costBuy: 100
     costSell: 50
     monthlyBuyLimit: 150
@@ -689,9 +690,9 @@ items:
     listOrder: 200120
   - type: STR_12GAUGE_BUCKSHOT_X8
     categories: [ STR_FIREARMS, STR_SHOTGUNS, STR_CLIPS ]
-    size: 0.01
+    size: 0.005
     costBuy: 500
-    costSell: 250
+    costSell: 25
     monthlyBuyLimit: 150
     weight: 3
     bigSprite: 119
@@ -716,9 +717,9 @@ items:
     listOrder: 200280
   - type: STR_12GAUGE_NON_LETHAL_X8
     categories: [ STR_FIREARMS, STR_SHOTGUNS, STR_CLIPS ]
-    size: 0.01
+    size: 0.005
     costBuy: 900
-    costSell: 850
+    costSell: 85
     monthlyBuyLimit: 150
     weight: 3
     bigSprite: 120
@@ -744,9 +745,9 @@ items:
     listOrder: 200290
   - type: STR_12GAUGE_SLUG_X8
     categories: [ STR_FIREARMS, STR_SHOTGUNS, STR_CLIPS ]
-    size: 0.01
+    size: 0.005
     costBuy: 600
-    costSell: 250
+    costSell: 25
     monthlyBuyLimit: 150
     weight: 3
     bigSprite: 121
@@ -769,10 +770,10 @@ items:
     listOrder: 200300
   - type: STR_12GAUGE_ELERIUM_SHARDS_X8
     categories: [ STR_FIREARMS, STR_SHOTGUNS, STR_CLIPS, STR_FUSION ]
-    size: 0.01
+    size: 0.005
     requires:
       - STR_ELERIUM_FUSION
-    costSell: 25000
+    costSell: 2500
     weight: 3
     bigSprite: 122
     floorSprite: 122
@@ -800,7 +801,7 @@ items:
     categories: [ STR_FIREARMS, STR_ARTILLERY, STR_CLIPS ]
     size: 0.01
     costBuy: 500
-    costSell: 470
+    costSell: 47
     requiresBuyCountry: STR_USA
     monthlyBuyLimit: 100
     weight: 2
@@ -828,7 +829,7 @@ items:
     categories: [ STR_FIREARMS, STR_ARTILLERY, STR_CLIPS ]
     size: 0.01
     costBuy: 600
-    costSell: 400
+    costSell: 40
     requiresBuyCountry: STR_USA
     monthlyBuyLimit: 100
     weight: 2
@@ -852,7 +853,7 @@ items:
     categories: [ STR_FIREARMS, STR_ARTILLERY, STR_CLIPS ]
     size: 0.01
     costBuy: 300
-    costSell: 200
+    costSell: 20
     requiresBuyCountry: STR_USA
     monthlyBuyLimit: 100
     weight: 2
@@ -873,8 +874,8 @@ items:
       - STR_USA_SUPPORT_RESEARCH
     categories: [ STR_FIREARMS, STR_ARTILLERY, STR_CLIPS ]
     size: 0.01
-    costBuy: 1500
-    costSell: 800
+    costBuy: 150
+    costSell: 80
     requiresBuyCountry: STR_USA
     monthlyBuyLimit: 100
     weight: 2
@@ -897,7 +898,7 @@ items:
     listOrder: 200650
   - type: STR_38_REVOLVER_AMMO_X6
     categories: [ STR_FIREARMS, STR_PISTOLS, STR_CLIPS ]
-    size: 0.01
+    size: 0.005
     costBuy: 80
     costSell: 40
     requiresBuyCountry: STR_USA
@@ -920,7 +921,7 @@ items:
     categories: [ STR_FIREARMS, STR_SNIPER_RIFLES, STR_CLIPS ]
     size: 0.005
     costBuy: 600
-    costSell: 500
+    costSell: 50
     requiresBuyCountry: STR_USA
     monthlyBuyLimit: 200
     weight: 3
@@ -941,9 +942,9 @@ items:
     categories: [ STR_FIREARMS, STR_SHOTGUNS, STR_NATO_TECH, STR_CLIPS ]
     requiresBuy:
       - STR_NATO_SUPPORT_RESEARCH
-    size: 0.01
+    size: 0.005
     costBuy: 300
-    costSell: 250
+    costSell: 25
     monthlyBuyLimit: 200
     weight: 2
     bigSprite: 129
@@ -964,7 +965,7 @@ items:
       - STR_USA_SUPPORT_RESEARCH
     size: 0.02
     costBuy: 1600
-    costSell: 1200
+    costSell: 800
     requiresBuyCountry: STR_USA
     monthlyBuyLimit: 50
     weight: 8
@@ -995,7 +996,7 @@ items:
       - STR_NATO_SUPPORT_RESEARCH
     size: 0.02
     costBuy: 1600
-    costSell: 1200
+    costSell: 120
     monthlyBuyLimit: 50
     weight: 6
     bigSprite: 130
@@ -1024,7 +1025,7 @@ items:
       - STR_NATO_SUPPORT_RESEARCH
     size: 0.02
     costBuy: 6200
-    costSell: 5000
+    costSell: 500
     monthlyBuyLimit: 50
     weight: 6
     bigSprite: 131
@@ -1083,7 +1084,7 @@ items:
       - STR_USSR_SUPPORT_RESEARCH
     size: 0.02
     costBuy: 1600
-    costSell: 1200
+    costSell: 120
     requiresBuyCountry: STR_RUSSIA
     monthlyBuyLimit: 50
     weight: 6
@@ -1113,7 +1114,7 @@ items:
       - STR_USSR_SUPPORT_RESEARCH
     size: 0.02
     costBuy: 2200
-    costSell: 2000
+    costSell: 200
     requiresBuyCountry: STR_RUSSIA
     monthlyBuyLimit: 50
     weight: 6
@@ -4977,8 +4978,8 @@ items:
     requires:
       - STR_ALLOY_RIFLES
     categories: [STR_ALLOY, STR_UNEXCOM_TECH, STR_FIREARMS, STR_RIFLES, STR_CARBINES, STR_CLIPS]
-    size: 0.01
-    costSell: 2250
+    size: 0.002
+    costSell: 120
     weight: 4
     bigSprite: 1212
     floorSprite: 1211
@@ -5004,8 +5005,8 @@ items:
     requires:
       - STR_ALLOY_RIFLES
     categories: [STR_ALLOY, STR_UNEXCOM_TECH, STR_FIREARMS, STR_RIFLES, STR_CARBINES, STR_CLIPS]
-    size: 0.01
-    costSell: 2250
+    size: 0.002
+    costSell: 120
     weight: 2
     bigSprite: 1220
     floorSprite: 1211
@@ -5082,8 +5083,8 @@ items:
     requires:
       - STR_ALLOY_CLOSE
     categories: [STR_ALLOY, STR_UNEXCOM_TECH, STR_FIREARMS, STR_RIFLES, STR_CARBINES, STR_CLIPS]
-    size: 0.01
-    costSell: 2250
+    size: 0.002
+    costSell: 120
     weight: 2
     bigSprite: 1210
     floorSprite: 1209
@@ -5109,8 +5110,8 @@ items:
     requires:
       - STR_ALLOY_CLOSE
     categories: [STR_ALLOY, STR_UNEXCOM_TECH, STR_FIREARMS, STR_RIFLES, STR_CARBINES, STR_CLIPS]
-    size: 0.01
-    costSell: 2250
+    size: 0.002
+    costSell: 120
     weight: 1
     bigSprite: 1219
     floorSprite: 1209
@@ -5182,8 +5183,8 @@ items:
     requires:
       - STR_ALLOY_CLOSE
     categories: [STR_ALLOY, STR_UNEXCOM_TECH, STR_FIREARMS, STR_SHOTGUNS, STR_CLIPS]
-    size: 0.01
-    costSell: 2500
+    size: 0.002
+    costSell: 120
     weight: 2
     bigSprite: 1203
     floorSprite: 1213
@@ -5256,8 +5257,8 @@ items:
     requires:
       - STR_ALLOY_CLOSE
     categories: [STR_ALLOY, STR_UNEXCOM_TECH, STR_FIREARMS, STR_SHOTGUNS, STR_CLIPS]
-    size: 0.01
-    costSell: 3500
+    size: 0.001
+    costSell: 70
     weight: 2
     bigSprite: 1214
     floorSprite: 1213
@@ -5319,8 +5320,8 @@ items:
     requires:
       - STR_ALLOY_EXPLOSIVE
     categories: [STR_ALLOY, STR_UNEXCOM_TECH, STR_FIREARMS, STR_CLIPS, STR_ARTILLERY]
-    size: 0.01
-    costSell: 4700
+    size: 0.005
+    costSell: 250
     weight: 3
     bigSprite: 1217
     floorSprite: 1208
@@ -5350,7 +5351,7 @@ items:
     requires:
       - STR_ALLOY_EXPLOSIVE
     size: 0.01
-    costSell: 2400
+    costSell: 120
     weight: 2
     bigSprite: 1205
     floorSprite: 1204
@@ -5419,8 +5420,8 @@ items:
     requires:
       - STR_ALLOY_HEAVY
     categories: [STR_ALLOY, STR_UNEXCOM_TECH, STR_ARTILLERY, STR_LMGS, STR_CLIPS]
-    size: 0.01
-    costSell: 2250
+    size: 0.005
+    costSell: 120
     weight: 6
     bigSprite: 1208
     floorSprite: 1207
@@ -5446,8 +5447,8 @@ items:
     requires:
       - STR_ALLOY_HEAVY
     categories: [STR_ALLOY, STR_UNEXCOM_TECH, STR_ARTILLERY, STR_LMGS, STR_CLIPS]
-    size: 0.01
-    costSell: 2250
+    size: 0.05
+    costSell: 120
     weight: 4
     bigSprite: 1218
     floorSprite: 1207
@@ -5523,8 +5524,8 @@ items:
     requires:
       - STR_ALLOY_HEAVY
     categories: [STR_ALLOY, STR_UNEXCOM_TECH, STR_FIREARMS, STR_SNIPER_RIFLES]
-    size: 0.01
-    costSell: 2250
+    size: 0.003
+    costSell: 150
     weight: 2
     bigSprite: 1216
     floorSprite: 1207
@@ -5553,8 +5554,8 @@ items:
     categories: [STR_ALLOY, STR_UNEXCOM_TECH, STR_FIREARMS, STR_SNIPER_RIFLES]
     requires:
       - STR_ALLOY_HEAVY
-    size: 0.01
-    costSell: 2250
+    size: 0.003
+    costSell: 125
     weight: 2
     bigSprite: 1221
     floorSprite: 1207
