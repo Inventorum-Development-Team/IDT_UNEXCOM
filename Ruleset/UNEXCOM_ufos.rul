@@ -1200,7 +1200,7 @@ ufos:
           fuseTimers:
             ATURRET_SPAWNER: [0, 0]
             PTURRET_SPAWNER: [0, 0]
-            SPTURRET_SPAWNER: [0, 0]:
+            SPTURRET_SPAWNER: [0, 0]
         - name: IDT_UFOFSTRIKERB3
           width: 20
           length: 30
@@ -1545,9 +1545,9 @@ ufos:
               - [26, 32, 7]
               - [26, 41, 7]
             PTURRET_SPAWNER:
-              - [10, 12, 9]
-              - [18, 12, 9]
-              - [14, 33, 9]
+              - [10, 12, 13]
+              - [18, 12, 13]
+              - [14, 33, 13]
               ##########
               - [7, 5, 9]
               - [7, 41, 9]
@@ -1557,11 +1557,11 @@ ufos:
               - [13, 10, 1]
               - [13, 14, 1]
               - [13, 17, 1]
-              - [13, 11, 1]
+              - [13, 21, 1]
               - [16, 10, 1]
               - [16, 14, 1]
               - [16, 17, 1]
-              - [16, 11, 1]
+              - [16, 21, 1]
               ###################
               - [12, 7, 2]
               - [12, 24, 2]
@@ -1623,7 +1623,7 @@ ufos:
               - [11, 12, 1]
               - [13, 12, 1]
               - [16, 12, 1]
-              - [14, 12, 1]
+              - [18, 12, 1]
               ###################
               - [13, 23, 1]
               - [16, 23, 1]
@@ -1786,7 +1786,7 @@ ufos:
           fuseTimers:
             ATURRET_SPAWNER: [0, 0]
             PTURRET_SPAWNER: [0, 0]
-            SPTURRET_SPAWNER: [0, 0]:
+            SPTURRET_SPAWNER: [0, 0]
 #END SUPPLY SHIP
   - type: ALIEN_FORT_ENTRY
     size: STR_SMALL
