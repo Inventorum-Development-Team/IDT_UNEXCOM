@@ -1663,6 +1663,7 @@ armors:
     spriteInv: BMD1M0.SPK
     allowInv: true
     instantWoundRecovery: true
+    personalLight: 20
     weight: -200
     stats:
       tu: 90
@@ -1731,6 +1732,7 @@ armors:
     spriteInv: SALADINM0.SPK
     allowInv: true
     instantWoundRecovery: true
+    personalLight: 20
     weight: -200
     stats:
       tu: 110
@@ -1783,7 +1785,6 @@ armors:
      - 0.0 # Smoke
      - 0.8 # Elerium Fusion
     loftempsSet: [ 92, 89, 90, 91 ]
-    personalLight: 20
     specialWeapon: STR_VEHICLECRASH
 #####################################
 ####### LEGIONNAIRE LASER TANK ###########
@@ -1794,7 +1795,11 @@ armors:
     spriteInv: LEGIONNAIREM0.SPK
     allowInv: true
     instantWoundRecovery: true
-    weight: -300
+    personalLight: 20
+    visibilityAtDark: 30
+    visibilityAtDay: 50
+    heatVision: 35
+    weight: -400
     stats:
       tu: 110
       stamina: 100
@@ -1846,7 +1851,6 @@ armors:
      - 0.0 # Smoke
      - 0.7 # Elerium Fusion
     loftempsSet: [ 92, 89, 90, 91 ]
-    personalLight: 20
     specialWeapon: STR_TANKCRUSH
 #####################################
 ####### M1A1APC1 UN APC ###############
@@ -1857,6 +1861,7 @@ armors:
     spriteInv: M113A1V1.SPK
     allowInv: true
     instantWoundRecovery: true
+    personalLight: 20
     weight: -150
     stats:
       tu: 60
@@ -1909,7 +1914,6 @@ armors:
      - 0.0 # Smoke
      - 0.8 # Elerium Fusion
     loftempsSet: [ 92, 89, 90, 91 ]
-    personalLight: 20
     specialWeapon: STR_TANKCRUSH
 #####################################
 ####### M1A1APC1 UN APC ###############
@@ -1920,7 +1924,10 @@ armors:
     spriteInv: M113A1V2.SPK
     allowInv: true
     instantWoundRecovery: true
-    weight: -150
+    visibilityAtDark: 30
+    visibilityAtDay: 35
+    heatVision: 35
+    weight: -200
     stats:
       tu: 60
       stamina: 100
@@ -1983,6 +1990,9 @@ armors:
     spriteInv: M1ONTOST1.SPK
     allowInv: true
     instantWoundRecovery: true
+    visibilityAtDark: 30
+    visibilityAtDay: 35
+    heatVision: 35
     weight: -175
     stats:
       tu: 60

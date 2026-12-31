@@ -2480,6 +2480,13 @@ crafts:
       - [10, 14, 1, 0]
       - [11, 13, 1, 0]
 #############
+################# Cut the Crap
+  - type: STR_SKYRANGER
+    requires:
+      - STR_TECH_LOCK_RESTRICT
+  - type: STR_INTERCEPTOR
+    requires:
+      - STR_TECH_LOCK_RESTRICT
 ##### Manufacture Aircrafts
 manufacture:
   - name: STR_TUNNAN_MK2
@@ -2541,3 +2548,5 @@ manufacture:
       STR_ALIEN_ALLOYS: 75
       STR_ELERIUM_115: 25
 
+################# Cut the Crap
+  #- name: SKYRANGER

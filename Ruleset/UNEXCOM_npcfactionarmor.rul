@@ -2587,6 +2587,9 @@ armors:
     sideArmor: 5
     rearArmor: 5
     underArmor: 2
+    visibilityAtDark: 20
+    visibilityAtDay: 50
+    heatVision: 20
     damageModifier:
       - 1.0
       - 1.0
@@ -2604,6 +2607,10 @@ armors:
     spriteSheet: PATTON.PCK
     spriteInv: PATTON
     allowInv: true
+    personalLight: 15
+    visibilityAtDark: 20
+    visibilityAtDay: 50
+    heatVision: 20
     customArmorPreviewIndex: 557
     builtInWeapons:
       - STR_105MM_CANNON
@@ -2639,6 +2646,10 @@ armors:
     spriteSheet: SHERIDAN.PCK
     spriteInv: SHERIDAN
     allowInv: true
+    personalLight: 20
+    visibilityAtDark: 20
+    visibilityAtDay: 50
+    heatVision: 20
     customArmorPreviewIndex: 557
     builtInWeapons:
       - STR_M81E1
@@ -2668,7 +2679,6 @@ armors:
      - 0.0 # Smoke
      - 0.8 # Elerium Fusion
     loftempsSet: [ 92, 89, 90, 91 ]
-    personalLight: 20
     #specialWeapon: STR_TANKCRUSH
 ####################################
   - type: EUROPEAN_SOLDIER_ARMOR
@@ -2680,6 +2690,9 @@ armors:
     sideArmor: 5
     rearArmor: 5
     underArmor: 2
+    visibilityAtDark: 20
+    visibilityAtDay: 50
+    heatVision: 20
     damageModifier:
       - 1.0
       - 1.0
@@ -2697,6 +2710,10 @@ armors:
     spriteSheet: LEOPARD.PCK
     spriteInv: LEOPARD
     allowInv: true
+    personalLight: 20
+    visibilityAtDark: 20
+    visibilityAtDay: 50
+    heatVision: 20
     customArmorPreviewIndex: 557
     builtInWeapons:
       - STR_105MM_CANNON
@@ -2726,12 +2743,15 @@ armors:
      - 0.0 # Smoke
      - 0.8 # Elerium Fusion
     loftempsSet: [ 92, 89, 90, 91 ]
-    personalLight: 20
     #specialWeapon: STR_UNARMED_UNIFORM
   - type: SALADIN_CAR_ARMOR_NPC
     spriteSheet: SALADIN.PCK
     spriteInv: SALADIN
     allowInv: true
+    personalLight: 20
+    visibilityAtDark: 20
+    visibilityAtDay: 50
+    heatVision: 20
     customArmorPreviewIndex: 557
     builtInWeapons:
       - STR_L5A1_GUN
@@ -2761,7 +2781,6 @@ armors:
      - 0.0 # Smoke
      - 0.8 # Elerium Fusion
     loftempsSet: [ 92, 89, 90, 91 ]
-    personalLight: 20
     #specialWeapon: STR_UNARMED_UNIFORM
 ##################################
   - type: SOVIET_SOLDIER_ARMOR
@@ -2773,6 +2792,9 @@ armors:
     sideArmor: 5
     rearArmor: 5
     underArmor: 2
+    visibilityAtDark: 20
+    visibilityAtDay: 50
+    heatVision: 20
     damageModifier:
       - 1.0
       - 1.0
@@ -2789,6 +2811,10 @@ armors:
     spriteSheet: T54.PCK
     spriteInv: T54
     allowInv: true
+    personalLight: 20
+    visibilityAtDark: 20
+    visibilityAtDay: 50
+    heatVision: 20
     customArmorPreviewIndex: 557
     builtInWeapons:
       - STR_100MM_CANNON
@@ -2818,12 +2844,15 @@ armors:
      - 0.0 # Smoke
      - 0.8 # Elerium Fusion
     loftempsSet: [ 92, 89, 90, 91 ]
-    personalLight: 20
     #specialWeapon: STR_TANKCRUSH
   - type: BMP_TANK_ARMOR
     spriteSheet: BMP.PCK
     spriteInv: BMP
     allowInv: true
+    personalLight: 20
+    visibilityAtDark: 20
+    visibilityAtDay: 50
+    heatVision: 20
     customArmorPreviewIndex: 557
     builtInWeapons:
       - STR_2A28_GROM
@@ -2853,7 +2882,6 @@ armors:
      - 0.0 # Smoke
      - 0.8 # Elerium Fusion
     loftempsSet: [ 92, 89, 90, 91 ]
-    personalLight: 20
     #specialWeapon: STR_TANKCRUSH
 ############### Ended Section
 ######## Stationary Turrets here.
